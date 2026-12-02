@@ -10,28 +10,6 @@
   },
   "fetched": "2026-12-01T03:56:55.940046+00:00"
  },
- "https://www.commonwealthclub.org/events/2026-11-30/sheba-shobashini-how-resist-adopting-spiritual-inferiority-complex": {
-  "detail": {
-   "description": "One of the most persistent and pernicious problems caused by patriarchal cultures is the internalization of inferiority in the socially powerless.",
-   "end_iso": null,
-   "livestream": true,
-   "start_iso": "2026-12-01T02:00:00",
-   "title": "Sheba Shobashini: How to Resist Adopting a Spiritual Inferiority Complex",
-   "venue": "The Commonwealth Club of California, Taube Family Auditorium, San Francisco, CA, 94105"
-  },
-  "fetched": "2026-12-01T03:56:55.940046+00:00"
- },
- "https://www.commonwealthclub.org/events/2026-12-01/media-civic-infrastructure-building-culture-and-communities-we-need": {
-  "detail": {
-   "description": "What if we understood local media not simply as a source of news and information, but as essential civic infrastructure? At a moment when local journalism is shrinking, public trust is eroding, and communities are increasingly disconnected, we need to rethink the role media plays in the places we call home. A healthy civic life depends on more than informed residents. It depends on people feeling connected to one another, seeing themselves and their communities represented, having opportunities to participate in public life, and developing a shared sense of belonging and possibility.",
-   "end_iso": null,
-   "livestream": false,
-   "start_iso": "2026-12-02T01:30:00",
-   "title": "Media as Civic Infrastructure: Building the Culture and Communities We Need",
-   "venue": "Commonwealth Club World Affairs of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
-  },
-  "fetched": "2026-12-01T03:56:55.940046+00:00"
- },
  "https://www.commonwealthclub.org/events/2026-12-02/intersection-art-therapy-and-spiritual-enlightenment-engineers-perspective": {
   "detail": {
    "description": "Rob Mintz, chief curator at the Asian Art Museum and artist Nick Dong explore the intersections of art, technology and Buddhist awakening\u2014a conversation with the artist and a museum curator. Integrating the invisible connections of sound, light and metal work to eliminate societal fractures and create a universal spiritual awareness, Oakland artist Nick Dong, a visionary craftsman, sculptor and engineer, brings to Commonwealth Club World Affairs a unique audiovisual experience that\u2019s totally different from anything Club members have ever seen or heard before.",
@@ -184,7 +162,7 @@
    "title": "Neil Ruiz With Dion Lim on Everyday Americans: Asians in the U.S. Today",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-11-28T21:00:53.580513+00:00"
+  "fetched": "2026-12-02T11:52:26.554230+00:00"
  },
  "https://www.commonwealthclub.org/events/2026-12-11/holiday-mixer-club-2026-music-art-bites-and-bevs": {
   "detail": {
@@ -373,6 +351,17 @@
   },
   "fetched": "2026-12-01T03:56:55.940046+00:00"
  },
+ "https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china": {
+  "detail": {
+   "description": "Come get a front-seat account of the innovation war being waged between the United States and China. Venture capitalist Josh Zoffler says Washington has gotten tech competition completely wrong, and he\u2019s got a plan for America to leapfrog its rivals.",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-02-03T02:00:00",
+   "title": "Josh Zoffer: U.S. vs. China",
+   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-02T11:52:26.554230+00:00"
+ },
  "https://www.commonwealthclub.org/events/2027-02-11/economy-2027-will-boomcession-continue": {
   "detail": {
    "description": "The Walter E. Hoadley Annual Economic Forecast, presented by Bank of America. The current state of the U.S. economy has been described as a \u201cboomcession\u201d: Even as a surge in AI investment is boosting the stock market and GDP, many ordinary Americans are feeling left behind. To be sure, the economy is still booming, at least on paper, and consumers are still spending, But inflation, rising gas prices, and borrowing costs are all putting the squeeze on households.",
@@ -426,7 +415,7 @@
    "title": "Robert Sutton, Alison Fragale and Kim Scott: 20 Years of the Definitive Guide to Working with and Surviving Bullies, Jerks and More",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-11-28T21:00:53.580513+00:00"
+  "fetched": "2026-12-02T11:52:26.554230+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-04/chip-bergh-levis-story": {
   "detail": {
@@ -481,7 +470,7 @@
    "title": "Zephyr Teachout: Anti-Monopoly, A Citizen\u2019s Guide",
    "venue": "Commonwealth Club World Affairs of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-11-28T21:00:53.580513+00:00"
+  "fetched": "2026-12-02T11:52:26.554230+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-25/robert-mark-kamen-screenwriters-journey": {
   "detail": {
