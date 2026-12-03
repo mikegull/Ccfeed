@@ -10,28 +10,6 @@
   },
   "fetched": "2026-12-01T03:56:55.940046+00:00"
  },
- "https://www.commonwealthclub.org/events/2026-12-02/intersection-art-therapy-and-spiritual-enlightenment-engineers-perspective": {
-  "detail": {
-   "description": "Rob Mintz, chief curator at the Asian Art Museum and artist Nick Dong explore the intersections of art, technology and Buddhist awakening\u2014a conversation with the artist and a museum curator. Integrating the invisible connections of sound, light and metal work to eliminate societal fractures and create a universal spiritual awareness, Oakland artist Nick Dong, a visionary craftsman, sculptor and engineer, brings to Commonwealth Club World Affairs a unique audiovisual experience that\u2019s totally different from anything Club members have ever seen or heard before.",
-   "end_iso": null,
-   "livestream": false,
-   "start_iso": "2026-12-03T01:30:00",
-   "title": "The Intersection of Art Therapy and Spiritual Enlightenment: An Engineer\u2019s Perspective!",
-   "venue": "Commonwealth Club World Affairs of California, 110 The Embarcadero, San Francisco, CA, 94105"
-  },
-  "fetched": "2026-12-01T03:56:55.940046+00:00"
- },
- "https://www.commonwealthclub.org/events/2026-12-02/michael-mondavi-biography-book-launch-deals-drama-drive-michael-mondavi-and": {
-  "detail": {
-   "description": "Today, California\u2019s wine industry creates about $84 billion in economic activity in the state, supporting hundreds of thousands of jobs and contributing billions in state and federal taxes. Join us for an inside look at the deals, drama and drive behind one of America\u2019s greatest wine dynasties when Michael Mondavi comes to the Club.",
-   "end_iso": null,
-   "livestream": true,
-   "start_iso": "2026-12-03T02:00:00",
-   "title": "Michael Mondavi Biography Book Launch\u2014Deals Drama Drive: Michael Mondavi and the Making of Napa Valley",
-   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
-  },
-  "fetched": "2026-12-01T03:56:55.940046+00:00"
- },
  "https://www.commonwealthclub.org/events/2026-12-03/50-years-mother-jones-adam-hochschild-and-monika-bauerlein": {
   "detail": {
    "description": "San Francisco has a rich journalism history that includes being home to the nation\u2019s first investigative news organization, Mother Jones. The independent, nonprofit news outlet started in 1976 in an office above a McDonald\u2019s restaurant, and has been exposing wrongdoing among governments and corporations, and holding the powerful to account for 50 years.",
@@ -361,6 +339,17 @@
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-02T11:52:26.554230+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-02-10/beyond-pitt-dr-barbara-bond-americas-emergency-room-crisis": {
+  "detail": {
+   "description": "America's emergency departments are where the nation's public health failures converge\u2014and where the consequences are life or death. In The Wrong One Died, emergency physician Barbara Bond takes readers inside the ER to reveal a system stretched to the breaking point. Through vivid, unflinching stories from the front lines, Dr. Bond captures the daily realities of emergency medicine: overcrowded waiting rooms, staff shortages, medication scarcities, and the constant risk of catastrophic error.",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-02-11T01:30:00",
+   "title": "Beyond 'The Pitt': Dr. Barbara Bond on America\u2019s Emergency Room Crisis",
+   "venue": "Commonwealth Club World Affairs of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-03T15:56:35.930726+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-02-11/economy-2027-will-boomcession-continue": {
   "detail": {
