@@ -10,17 +10,6 @@
   },
   "fetched": "2026-12-04T21:31:19.307579+00:00"
  },
- "https://www.commonwealthclub.org/events/2026-12-04/venture-philanthropy-leader-jim-bildner-turning-hope-action": {
-  "detail": {
-   "description": "In a world full of seemingly endless challenges, one human characteristic separates those who only see the world\u2019s flaws from those who see its potential for change\u2014and that characteristic is hope.",
-   "end_iso": null,
-   "livestream": true,
-   "start_iso": "2026-12-05T02:00:00",
-   "title": "Venture Philanthropy Leader Jim Bildner: Turning Hope Into Action",
-   "venue": "Commonwealth Club World Affairs of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
-  },
-  "fetched": "2026-12-04T21:31:19.307579+00:00"
- },
  "https://www.commonwealthclub.org/events/2026-12-05/steal-story-please-film-screening-and-qa-amy-goodman-and-carl-deal": {
   "detail": {
    "description": "Fiercely independent journalist Amy Goodman has spent three decades holding the powerful to account, reporting from war zones and the Democracy Now! newsroom. Taking on politicians, CEOs and riot police, Goodman has reported some of the most urgent and underreported stories of our time.",
@@ -107,7 +96,7 @@
    "title": "Neil Ruiz With Dion Lim on Everyday Americans: Asians in the U.S. Today",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-02T11:52:26.554230+00:00"
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
  },
  "https://www.commonwealthclub.org/events/2026-12-11/holiday-mixer-club-2026-music-art-bites-and-bevs": {
   "detail": {
@@ -185,6 +174,17 @@
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-04T21:31:19.307579+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-01-07/imperfect-circles-discussion-group-orinda-library": {
+  "detail": {
+   "description": "Are you a person who never tires of talking or thinking about philosophical, scientific or religious theories? Are you interested in psychological insights, or attempts at such insights, into human life? There are many who would insist that being realistic about human life means you should ignore such fundamental questions\u2014starting around the time the ink dries on your diploma. But it is unrealistic to ignore the fundamental explanatory concepts that underlie each successful human civilization\u2014concepts that sometimes help and sometimes hinder us in our pursuit of happiness.",
+   "end_iso": null,
+   "livestream": false,
+   "start_iso": "2027-01-08T02:30:00",
+   "title": "Imperfect Circles Discussion Group at the Orinda Library",
+   "venue": "Orinda Public Library, 26 Orinda Way, Orinda, CA, 94563"
+  },
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-01-07/michael-shellenberger-and-alex-gutentag-lefts-war-reality-0": {
   "detail": {
@@ -309,14 +309,25 @@
  },
  "https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china": {
   "detail": {
-   "description": "Come get a front-seat account of the innovation war being waged between the United States and China. Venture capitalist Josh Zoffler says Washington has gotten tech competition completely wrong, and he\u2019s got a plan for America to leapfrog its rivals.",
+   "description": "Come get a front-seat account of the innovation war being waged between the United States and China. Former White House official Josh Zoffer says Washington has gotten tech competition completely wrong, and he\u2019s got a plan for America to leapfrog its rivals.",
    "end_iso": null,
    "livestream": true,
    "start_iso": "2027-02-03T02:00:00",
    "title": "Josh Zoffer: U.S. vs. China",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-02T11:52:26.554230+00:00"
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-02-04/imperfect-circles-discussion-group-orinda-library": {
+  "detail": {
+   "description": "Are you a person who never tires of talking or thinking about philosophical, scientific or religious theories? Are you interested in psychological insights, or attempts at such insights, into human life? There are many who would insist that being realistic about human life means you should ignore such fundamental questions\u2014starting around the time the ink dries on your diploma. But it is unrealistic to ignore the fundamental explanatory concepts that underlie each successful human civilization\u2014concepts that sometimes help and sometimes hinder us in our pursuit of happiness.",
+   "end_iso": null,
+   "livestream": false,
+   "start_iso": "2027-02-05T02:30:00",
+   "title": "Imperfect Circles Discussion Group at the Orinda Library",
+   "venue": "Orinda Public Library, 26 Orinda Way, Orinda, CA, 94563"
+  },
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-02-10/beyond-pitt-dr-barbara-bond-americas-emergency-room-crisis": {
   "detail": {
@@ -339,6 +350,28 @@
    "venue": "The Commonwealth Club of California, 110 The Embarcadero, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-04T21:31:19.307579+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-02-17/michael-auerbach-prediction-markets-and-future-democracy": {
+  "detail": {
+   "description": "In recent years, prediction markets have swept the world, fundamentally changing the nature of gambling and making their youthful pioneers billionaires. Quickly outpacing traditional political polling in accuracy, these markets have made headlines for portending shocking events\u2014from Donald Trump\u2019s 2024 victory over Kamala Harris to the capture of Nicolas Maduro. But are these markets really a new phenomenon? And what does it mean when those tasked with safeguarding democracy hold financial stakes in its volatility?",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-02-18T02:00:00",
+   "title": "Michael Auerbach: Prediction Markets and the Future of Democracy",
+   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-02-23/5th-anniversary-russian-invasion-ukraine-quo-vadis-cui-bono": {
+  "detail": {
+   "description": "On the 24th of February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties\u2014reports claim more than 2.2 million Russian troops killed and wounded, and tens of thousands of Ukrainian civilian casualties. Russian troops occupy roughly 20 percent of Ukraine.",
+   "end_iso": null,
+   "livestream": false,
+   "start_iso": "2027-02-24T02:30:00",
+   "title": "5th Anniversary of the Russian Invasion of Ukraine: Quo Vadis? Cui Bono?",
+   "venue": "Lafayette Public Library, Don Tatzin Auditorium, Lafayette, CA, 94549"
+  },
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-02-23/amory-lovins-disruptive-energy-futures": {
   "detail": {
@@ -382,7 +415,7 @@
    "title": "Robert Sutton, Alison Fragale and Kim Scott: 20 Years of the Definitive Guide to Working with and Surviving Bullies, Jerks and More",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-02T11:52:26.554230+00:00"
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-04/chip-bergh-levis-story": {
   "detail": {
@@ -394,6 +427,17 @@
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-04T21:31:19.307579+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-03-04/imperfect-circles-discussion-group-orinda-library": {
+  "detail": {
+   "description": "Are you a person who never tires of talking or thinking about philosophical, scientific or religious theories? Are you interested in psychological insights, or attempts at such insights, into human life? There are many who would insist that being realistic about human life means you should ignore such fundamental questions\u2014starting around the time the ink dries on your diploma. But it is unrealistic to ignore the fundamental explanatory concepts that underlie each successful human civilization\u2014concepts that sometimes help and sometimes hinder us in our pursuit of happiness.",
+   "end_iso": null,
+   "livestream": false,
+   "start_iso": "2027-03-05T02:30:00",
+   "title": "Imperfect Circles Discussion Group at the Orinda Library",
+   "venue": "Orinda Public Library, 26 Orinda Way, Orinda, CA, 94563"
+  },
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-08/learning-through-place-how-schools-can-catalyze-community-and-environmental": {
   "detail": {
@@ -470,7 +514,7 @@
    "title": "Zephyr Teachout: Anti-Monopoly, A Citizen\u2019s Guide",
    "venue": "Commonwealth Club World Affairs of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-02T11:52:26.554230+00:00"
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-25/robert-mark-kamen-screenwriters-journey": {
   "detail": {
@@ -505,6 +549,17 @@
   },
   "fetched": "2026-12-04T21:31:19.307579+00:00"
  },
+ "https://www.commonwealthclub.org/events/2027-04-01/imperfect-circles-discussion-group-orinda-library": {
+  "detail": {
+   "description": "Are you a person who never tires of talking or thinking about philosophical, scientific or religious theories? Are you interested in psychological insights, or attempts at such insights, into human life? There are many who would insist that being realistic about human life means you should ignore such fundamental questions\u2014starting around the time the ink dries on your diploma. But it is unrealistic to ignore the fundamental explanatory concepts that underlie each successful human civilization\u2014concepts that sometimes help and sometimes hinder us in our pursuit of happiness.",
+   "end_iso": null,
+   "livestream": false,
+   "start_iso": "2027-04-02T01:30:00",
+   "title": "Imperfect Circles Discussion Group at the Orinda Library",
+   "venue": "Orinda Public Library, 26 Orinda Way, Orinda, CA, 94563"
+  },
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
+ },
  "https://www.commonwealthclub.org/events/2027-04-23/humanities-west-presents-mark-twain-his-own-words": {
   "detail": {
    "description": "Sit down with Humanities West to enjoy one of the first stand-up comedians: Mark Twain. In his own words. Mark Twain\u2019s worldwide on-stage performances in the 19th century were successfully imitated by many great actors throughout the second half of the 20th century, including Mark Dawidziak, who has been impersonating Twain for over 45 years. And no longer needs any makeup to pull that off.",
@@ -515,6 +570,17 @@
    "venue": "The Commonwealth Club of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-04T21:31:19.307579+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-05-06/imperfect-circles-discussion-group-orinda-library": {
+  "detail": {
+   "description": "Are you a person who never tires of talking or thinking about philosophical, scientific or religious theories? Are you interested in psychological insights, or attempts at such insights, into human life? There are many who would insist that being realistic about human life means you should ignore such fundamental questions\u2014starting around the time the ink dries on your diploma. But it is unrealistic to ignore the fundamental explanatory concepts that underlie each successful human civilization\u2014concepts that sometimes help and sometimes hinder us in our pursuit of happiness.",
+   "end_iso": null,
+   "livestream": false,
+   "start_iso": "2027-05-07T01:30:00",
+   "title": "Imperfect Circles Discussion Group at the Orinda Library",
+   "venue": "Orinda Public Library, 26 Orinda Way, Orinda, CA, 94563"
+  },
+  "fetched": "2026-12-05T21:20:34.167582+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-06-03/evening-dan-ashley-side-quests-significance": {
   "detail": {
