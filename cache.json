@@ -10,17 +10,6 @@
   },
   "fetched": "2026-12-04T21:31:19.307579+00:00"
  },
- "https://www.commonwealthclub.org/events/2026-12-05/steal-story-please-film-screening-and-qa-amy-goodman-and-carl-deal": {
-  "detail": {
-   "description": "Fiercely independent journalist Amy Goodman has spent three decades holding the powerful to account, reporting from war zones and the Democracy Now! newsroom. Taking on politicians, CEOs and riot police, Goodman has reported some of the most urgent and underreported stories of our time.",
-   "end_iso": null,
-   "livestream": false,
-   "start_iso": "2026-12-06T00:00:00",
-   "title": "\u2018Steal This Story, Please!\u2019 Film Screening and Q&A with Amy Goodman and Carl Deal",
-   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
-  },
-  "fetched": "2026-12-04T21:31:19.307579+00:00"
- },
  "https://www.commonwealthclub.org/events/2026-12-07/fed-what-evolution-reveals-about-food-diet-health-and-eating-well": {
   "detail": {
    "description": "Appetizers prepared by United States Coast Guard culinary students. How many times a day do you ask the question, \u201cWhat should I eat?\u201d Are you confused and overwhelmed by the thousands of factory-made foods supermarkets sell? Or the abundance of diets (paleo, Mediterranean, low-fat, low-carb, low-calorie, intermittent fasting, vegan, vegetarian, carnivore) claimed to optimize your health and manage your weight?",
@@ -197,6 +186,17 @@
   },
   "fetched": "2026-12-04T21:31:19.307579+00:00"
  },
+ "https://www.commonwealthclub.org/events/2027-01-13/reinventing-local-government-bay-area-incremental-reform-systemic-change": {
+  "detail": {
+   "description": "Join us for \"Reinventing Local Government in the Bay Area,\" a member-led forum program featuring Ben Rosenfield. We will explore how past experiments with reforming local government institutions in the Bay Area have worked\u2014and where they\u2019ve fallen short.",
+   "end_iso": null,
+   "livestream": false,
+   "start_iso": "2027-01-14T01:30:00",
+   "title": "Reinventing Local Government in the Bay Area: From Incremental Reform to Systemic Change",
+   "venue": "Commonwealth Club World Affairs of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-06T21:21:16.957442+00:00"
+ },
  "https://www.commonwealthclub.org/events/2027-01-14/chinese-americans-most-litigious-civilly-disobedient-americans": {
   "detail": {
    "description": "David Y. Lei, born in Taiwan, immigrated to the United States in 1956. He began his career as a social worker in San Francisco\u2019s Chinatown in the late 1960s, working with young people involved in Chinatown gangs. In 1981, he entered the business world, exporting consumer products to Mexico. He sold his business in 2003 and retired. Lei served as vice chair of the Asian Art Museum board and directed San Francisco\u2019s Chinese New Year Parade from 1977 to 2006.",
@@ -307,6 +307,17 @@
   },
   "fetched": "2026-12-04T21:31:19.307579+00:00"
  },
+ "https://www.commonwealthclub.org/events/2027-02-01/kai-bird-and-susan-goldmark-roy-cohns-dark-journey-joe-mccarthy-donald-trump": {
+  "detail": {
+   "description": "Early in his first term, President Donald Trump reportedly asked in the heat of a political battle, \u201cWhere\u2019s my Roy Cohn?\u201d He was referring to his late mentor, lawyer, and fixer, best known as chief aide to Senator Joe McCarthy.",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-02-02T01:30:00",
+   "title": "Kai Bird and Susan Goldmark: Roy Cohn's Dark Journey from Joe McCarthy to Donald Trump",
+   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-06T21:21:16.957442+00:00"
+ },
  "https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china": {
   "detail": {
    "description": "Come get a front-seat account of the innovation war being waged between the United States and China. Former White House official Josh Zoffer says Washington has gotten tech competition completely wrong, and he\u2019s got a plan for America to leapfrog its rivals.",
@@ -338,7 +349,7 @@
    "title": "Beyond 'The Pitt': Dr. Barbara Bond on America\u2019s Emergency Room Crisis",
    "venue": "Commonwealth Club World Affairs of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-03T15:56:35.930726+00:00"
+  "fetched": "2026-12-06T21:21:16.957442+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-02-11/economy-2027-will-boomcession-continue": {
   "detail": {
@@ -394,6 +405,17 @@
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-04T21:31:19.307579+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-02-26/justice-stephen-breyer-twentieth-century-life": {
+  "detail": {
+   "description": "Future U.S. Supreme Court Associate Justice Stephen Breyer was born in San Francisco shortly before the Second World War. He grew up in a cosmopolitan world: recent immigrants living alongside more established families; Democrats and Republicans intersecting in civic organization; people from a mix of backgrounds and religions\u2014Italian, Chinese, African American, Jewish, WASP\u2014living in purposeful community.",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-02-26T21:00:00",
+   "title": "Justice Stephen Breyer: A Twentieth Century Life",
+   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-06T21:21:16.957442+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-01/george-hammond-reading-others-personalities": {
   "detail": {
