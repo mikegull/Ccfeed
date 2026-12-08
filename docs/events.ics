@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d3a681f470a1a6a6d08cb564af74603df636612d@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261118T010000Z
 DTEND:20261118T023000Z
 SUMMARY:Distinguished Citizens Awards Annual Gala 2026
@@ -26,7 +26,7 @@ DESCRIPTION:The 38th Commonwealth Club World Affairs' Distinguished Citizen
 END:VEVENT
 BEGIN:VEVENT
 UID:1f7b914b0f9084fd419e47c54c4f54adc75baf24@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261208T013000Z
 DTEND:20261208T030000Z
 SUMMARY:Nicholas Bagley: How Legal Reformers Accidentally Broke America
@@ -43,7 +43,7 @@ DESCRIPTION:From the left\, right and center\, many Americans would agree t
 END:VEVENT
 BEGIN:VEVENT
 UID:e8f83e88c7369c8514192313e2417a0822b13bcd@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261208T020000Z
 DTEND:20261208T033000Z
 SUMMARY:Fed Up: What Evolution Reveals about Food\, Diet\, Health and Eatin
@@ -63,7 +63,7 @@ DESCRIPTION:Appetizers prepared by United States Coast Guard culinary stude
 END:VEVENT
 BEGIN:VEVENT
 UID:a472c477c38fe9f9afcbc5ccaa4034479ccbc81d@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261209T010000Z
 DTEND:20261209T023000Z
 SUMMARY:Reading Californians: Jeanne Carstensen’s A Greek Tragedy—A Dea
@@ -80,7 +80,7 @@ DESCRIPTION:In 2015\, Europe faced its largest refugee crisis since World W
 END:VEVENT
 BEGIN:VEVENT
 UID:9b282a1cfb042ebebb7a0c68f7405291faaadef7@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261209T020000Z
 DTEND:20261209T033000Z
 SUMMARY:Daniel Swain: 2026 Stephen Schneider Award for Outstanding Climate 
@@ -103,7 +103,7 @@ DESCRIPTION:Have questions about weather and climate? Daniel Swain has answ
 END:VEVENT
 BEGIN:VEVENT
 UID:fd3bcd0bf1e791acf5a845d101bacdbfa381c140@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261209T030000Z
 DTEND:20261209T043000Z
 SUMMARY:The Novelist & the Economist: Kim Stanley Robinson and John Fullert
@@ -125,7 +125,7 @@ DESCRIPTION:A novelist and an economist walk into a bar. Outside\, the worl
 END:VEVENT
 BEGIN:VEVENT
 UID:fd65923573331c19bd352317ab3e6369689115cc@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261210T013000Z
 DTEND:20261210T030000Z
 SUMMARY:Learning Through Place: How Schools Can Catalyze Community and Envi
@@ -145,7 +145,7 @@ DESCRIPTION:What if schools were not just places where students learn about
 END:VEVENT
 BEGIN:VEVENT
 UID:7d39a7c6553e9c3d17b9adc3dc54a9bc1ce93246@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261210T020000Z
 DTEND:20261210T033000Z
 SUMMARY:Neil Ruiz With Dion Lim on Everyday Americans: Asians in the U.S. T
@@ -166,7 +166,7 @@ DESCRIPTION:Pew Research Center’s mission for more than a quarter century
 END:VEVENT
 BEGIN:VEVENT
 UID:2bf74cd9c0d3288111e1c815bc875c8439854ac4@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261212T013000Z
 DTEND:20261212T030000Z
 SUMMARY:Holiday Mixer at the Club 2026: Music\, Art\, Bites and Bevs
@@ -184,7 +184,7 @@ DESCRIPTION:You are cordially invited to an evening of holiday cheer\, good
 END:VEVENT
 BEGIN:VEVENT
 UID:d20f220c4b7856ac55ebee864c257452d08bc9d7@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261215T020000Z
 DTEND:20261215T033000Z
 SUMMARY:Out of the Darkness: Rediscovering Classic Swedish Literature
@@ -200,7 +200,7 @@ DESCRIPTION:Join Vendela Vida\, David Katznelson\, and Ulf Olsson to celebr
 END:VEVENT
 BEGIN:VEVENT
 UID:3c0ca5e0194e3486fb884153b6af593a50aad971@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261216T020000Z
 DTEND:20261216T033000Z
 SUMMARY:The Quantum Threat: What Happens When Our Digital Locks Stop Workin
@@ -219,7 +219,7 @@ DESCRIPTION:We rely on encryption every day\, usually without thinking abou
 END:VEVENT
 BEGIN:VEVENT
 UID:acf55c7fc084aee1b3407eaaa608d2f3f270720e@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261217T013000Z
 DTEND:20261217T030000Z
 SUMMARY:The Longevity Trap: Why the Obsessive Pursuit of Longevity Is Makin
@@ -238,7 +238,7 @@ DESCRIPTION:What if the obsessive pursuit of health’s itself making us si
 END:VEVENT
 BEGIN:VEVENT
 UID:e811fa12a3f32f2fc3a2148951335cf2afbfd65b@ccfeed
-DTSTAMP:20261206T212121Z
+DTSTAMP:20261208T031443Z
 DTSTART:20261217T020000Z
 DTEND:20261217T033000Z
 SUMMARY:Should Huckleberry Finn Be Banned from Our Schools — For Its Own 
@@ -254,818 +254,5 @@ DESCRIPTION:The Adventures of Huckleberry Finn has been in trouble almost f
  rammar and unconventional language.\n\nInfo & tickets: https://www.commonw
  ealthclub.org/events/2026-12-16/should-huckleberry-finn-be-banned-our-scho
  ols-its-own-good
-END:VEVENT
-BEGIN:VEVENT
-UID:d7547b71175706e8ee173f61bfc489dc5aea7995@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20261218T023000Z
-DTEND:20261218T040000Z
-SUMMARY:Jon Haveman: The Economics of Immigration
-LOCATION:Lafayette Public Library\, Don Tatzin Auditorium\, Lafayette\, CA\
- , 94549
-URL:https://www.commonwealthclub.org/events/2026-12-17/jon-haveman-economic
- s-immigration
-DESCRIPTION:Masked troops of ICE and CBP are scooping up immigrants\, occas
- ionally shooting or beating one or two. Is this good policy? Immigration i
- s a policy issue with both social and economic implications. Economics has
-  something to say about both. This presentation will shed light on several
-  aspects of immigration that tend to overwhelm the narrative. These are: c
- rime\, government support programs\, and jobs. It will also raise other is
- sues that ought to be contemplated when developing appropriate immigration
-  policy. About the Speaker\n\nInfo & tickets: https://www.commonwealthclub
- .org/events/2026-12-17/jon-haveman-economics-immigration
-END:VEVENT
-BEGIN:VEVENT
-UID:05acbfc184c99c6ad3f086d9b8c74f906f936d9a@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270106T180000Z
-DTEND:20270106T193000Z
-SUMMARY:AI and the Economy\, with SF Fed’s Mary C. Daly
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-06/ai-and-economy-sf-fe
- ds-mary-c-daly
-DESCRIPTION:Mary C. Daly is president and chief executive officer of the Fe
- deral Reserve Bank of San Francisco. In that capacity\, she serves the Twe
- lfth Federal Reserve District in setting monetary policy. Prior to that\, 
- President Daly was the executive vice president and director of research a
- t the San Francisco Fed\, which she joined in 1996. Join us for a discussi
- on on the economic implications of artificial intelligence and how it migh
- t impact productivity\, employment and growth.\n\nInfo & tickets: https://
- www.commonwealthclub.org/events/2027-01-06/ai-and-economy-sf-feds-mary-c-d
- aly
-END:VEVENT
-BEGIN:VEVENT
-UID:5f29cf86f0e7591cffb0395a351641cb22ea1c34@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270108T013000Z
-DTEND:20270108T030000Z
-SUMMARY:Michael Shellenberger and Alex Gutentag: The Left’s War on Realit
- y
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-07/michael-shellenberge
- r-and-alex-gutentag-lefts-war-reality-0
-DESCRIPTION:In The Left’s War on Reality\, Michael Shellenberger and Alex
-  Gutentag\, two former progressives\, delve into the unsettling truth behi
- nd the left’s policies. What they uncover is far more troubling than mer
- e unintended consequences. Through nine meticulously researched case studi
- es\, they reveal a shocking conclusion: the destruction caused by the left
-  isn’t accidental—it’s deliberate.\n\nInfo & tickets: https://www.co
- mmonwealthclub.org/events/2027-01-07/michael-shellenberger-and-alex-gutent
- ag-lefts-war-reality-0
-END:VEVENT
-BEGIN:VEVENT
-UID:49955a369517b7e5bd20e6525b63eb009969ca04@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270108T023000Z
-DTEND:20270108T040000Z
-SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
-LOCATION:Orinda Public Library\, 26 Orinda Way\, Orinda\, CA\, 94563
-URL:https://www.commonwealthclub.org/events/2027-01-07/imperfect-circles-di
- scussion-group-orinda-library
-DESCRIPTION:Are you a person who never tires of talking or thinking about p
- hilosophical\, scientific or religious theories? Are you interested in psy
- chological insights\, or attempts at such insights\, into human life? Ther
- e are many who would insist that being realistic about human life means yo
- u should ignore such fundamental questions—starting around the time the 
- ink dries on your diploma. But it is unrealistic to ignore the fundamental
-  explanatory concepts that underlie each successful human civilization—c
- oncepts that sometimes help and sometimes hinder us in our pursuit of happ
- iness.\n\nInfo & tickets: https://www.commonwealthclub.org/events/2027-01-
- 07/imperfect-circles-discussion-group-orinda-library
-END:VEVENT
-BEGIN:VEVENT
-UID:5199a38823e26d8c5108cd56992deb49cf4ab0ea@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270114T013000Z
-DTEND:20270114T030000Z
-SUMMARY:Reinventing Local Government in the Bay Area: From Incremental Refo
- rm to Systemic Change
-LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock Au
- ditorium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-13/reinventing-local-go
- vernment-bay-area-incremental-reform-systemic-change
-DESCRIPTION:Join us for "Reinventing Local Government in the Bay Area\," a 
- member-led forum program featuring Ben Rosenfield. We will explore how pas
- t experiments with reforming local government institutions in the Bay Area
-  have worked—and where they’ve fallen short.\n\nInfo & tickets: https:
- //www.commonwealthclub.org/events/2027-01-13/reinventing-local-government-
- bay-area-incremental-reform-systemic-change
-END:VEVENT
-BEGIN:VEVENT
-UID:4550c17855bb83b8d57e96206d382c442dd5a7f5@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270115T013000Z
-DTEND:20270115T030000Z
-SUMMARY:Chinese Americans: The Most Litigious\, Civilly Disobedient America
- ns
-LOCATION:The Commonwealth Club of California\, Toni Rembe Rock Auditorium\,
-  San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-14/chinese-americans-mo
- st-litigious-civilly-disobedient-americans
-DESCRIPTION:David Y. Lei\, born in Taiwan\, immigrated to the United States
-  in 1956. He began his career as a social worker in San Francisco’s Chin
- atown in the late 1960s\, working with young people involved in Chinatown 
- gangs. In 1981\, he entered the business world\, exporting consumer produc
- ts to Mexico. He sold his business in 2003 and retired. Lei served as vice
-  chair of the Asian Art Museum board and directed San Francisco’s Chines
- e New Year Parade from 1977 to 2006.\n\nInfo & tickets: https://www.common
- wealthclub.org/events/2027-01-14/chinese-americans-most-litigious-civilly-
- disobedient-americans
-END:VEVENT
-BEGIN:VEVENT
-UID:e2cff2cf249cab8aa9af3a5ec62a47bc5aecf6a2@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270115T023000Z
-DTEND:20270115T040000Z
-SUMMARY:From Cyberselfish to the Nerd Reich: The Rise of Radical Silicon Va
- lley
-LOCATION:Lafayette Public Library\, Don Tatzin Auditorium\, Lafayette\, CA\
- , 94549
-URL:https://www.commonwealthclub.org/events/2027-01-14/cyberselfish-nerd-re
- ich-rise-radical-silicon-valley
-DESCRIPTION:Paulina Borsook’s work Cyberselfish—now in a current printi
- ng\, has been rediscovered as "accidental prophecy"—has been called a sh
- arp\, prescient critique of Silicon Valley’s emerging elite during the l
- ate-1990s dot-com boom. She identified several toxic cultural undercurrent
- s that she says have now become mainstream realities across global tech in
- frastructure:\n\nInfo & tickets: https://www.commonwealthclub.org/events/2
- 027-01-14/cyberselfish-nerd-reich-rise-radical-silicon-valley
-END:VEVENT
-BEGIN:VEVENT
-UID:8d620e4de22d3f9c9f8f84bc675398ea3f3150d8@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270120T013000Z
-DTEND:20270120T030000Z
-SUMMARY:Robert Alter: The Language of Fiction\, the Craft of Writing and th
- e Pleasures of Reading
-LOCATION:The Commonwealth Club of California\, Toni Rembe Rock Auditorium\,
-  San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-19/robert-alter-languag
- e-fiction-craft-writing-and-pleasures-reading
-DESCRIPTION:What distinguishes the prose of great novels? How have celebrat
- ed novelists shaped language into a lasting source of insight and aestheti
- c pleasure? The award-winning literary critic Robert Alter explores the li
- terary devices and techniques novelists have used to write famous fiction.
- \n\nInfo & tickets: https://www.commonwealthclub.org/events/2027-01-19/rob
- ert-alter-language-fiction-craft-writing-and-pleasures-reading
-END:VEVENT
-BEGIN:VEVENT
-UID:4b24b4518541655e0887adb4212f9269a237107e@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270120T020000Z
-DTEND:20270120T033000Z
-SUMMARY:MythBusters’ Adam Savage on Finding Joy in Making Things
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-19/mythbusters-adam-sav
- age-finding-joy-making-things
-DESCRIPTION:Former “MythBusters” co-host Adam Savage has been described
-  as “a master maker\,” “a nerd’s nerd\,” and “somebody who blo
- ws stuff up.” In his 2020 book Every Tool’s a Hammer\, he writes: “T
- here was something special in the marriage between the structure of my bra
- in and what I could do with my hands. When I made stuff\, the world made s
- ense to me. It felt like my superpower.” Savage first used that superpow
- er in the special effects industry\, working on films like Star Wars: Epis
- ode I – The Phantom Menace\, Galaxy Quest\, and the Matrix sequels.\n\nI
- nfo & tickets: https://www.commonwealthclub.org/events/2027-01-19/mythbust
- ers-adam-savage-finding-joy-making-things
-END:VEVENT
-BEGIN:VEVENT
-UID:91c0f6059986ff40be9b86bc5ef39934d16441ca@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270122T020000Z
-DTEND:20270122T033000Z
-SUMMARY:‘Where You Find Me’ Film Screening and Q&A
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-21/where-you-find-me-fi
- lm-screening-and-qa
-DESCRIPTION:Where You Find Me is a short film directed by Jen Tocquigny tha
- t follows Betty Ann Bruno’s journey working as a Munchkin in The Wizard 
- of Oz to finding her way back to her family’s roots. After her family mo
- ved away from Hollywood\, her path was marked by many pivotal moments that
-  shaped her career. Betty Ann took a job in the CIA\, went through a perio
- d of civic activism in Oakland\, then an eventual run for City Council. Sh
- e went on to become a three-time Emmy Award-winning KTVU reporter—one of
-  the first broadcast positions for Asian-American women.\n\nInfo & tickets
- : https://www.commonwealthclub.org/events/2027-01-21/where-you-find-me-fil
- m-screening-and-qa
-END:VEVENT
-BEGIN:VEVENT
-UID:5607776c1185c0a987d99d5bb497e2613031e4f3@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270126T020000Z
-DTEND:20270126T033000Z
-SUMMARY:Little-Known (and Shocking) Revelations About the Character and Con
- duct of America’s Presidents
-LOCATION:Commonwealth Club World Affairs of California\, 110 The Embarcader
- o\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-25/little-known-and-sho
- cking-revelations-about-character-and-conduct-americas
-DESCRIPTION:How do scholars and experts rate the presidents? Who was smart\
- , and who was not? Who was inept or corrupt?\n\nInfo & tickets: https://ww
- w.commonwealthclub.org/events/2027-01-25/little-known-and-shocking-revelat
- ions-about-character-and-conduct-americas
-END:VEVENT
-BEGIN:VEVENT
-UID:26d588a34478b2ba93b0fe1c897462905dc51f12@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270127T013000Z
-DTEND:20270127T030000Z
-SUMMARY:Nico Perrino: Free Speech Generation
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-26/nico-perrino-free-sp
- eech-generation
-DESCRIPTION:Learn about the men and women who transformed America’s First
-  Amendment from an unfulfilled promise into the world’s strongest protec
- tion for free speech.\n\nInfo & tickets: https://www.commonwealthclub.org/
- events/2027-01-26/nico-perrino-free-speech-generation
-END:VEVENT
-BEGIN:VEVENT
-UID:66b00b61b8157035d8451d38bf9ce015eb6c99f2@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270127T013000Z
-DTEND:20270127T030000Z
-SUMMARY:NPR’s Emily Feng on How China’s Repression Fueled a Militant Mo
- vement…In Syria
-LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock Au
- ditorium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-26/nprs-emily-feng-how-
- chinas-repression-fueled-militant-movementin-syria
-DESCRIPTION:What drove a few thousand men and women from the deserts and ci
- ties of western China to the front lines of Syria’s war? In her new book
- \, Our Hearts Burned for Home\, journalist Emily Feng unearths the untold 
- story of Uyghur exiles who fled China’s expanding police state—only to
-  become a pivotal force behind the fall of Bashar al-Assad’s regime. At 
- the heart of this narrative is a startling paradox: Beijing’s repression
- \, meant to crush dissent\, instead scattered and radicalized a generation
- .\n\nInfo & tickets: https://www.commonwealthclub.org/events/2027-01-26/np
- rs-emily-feng-how-chinas-repression-fueled-militant-movementin-syria
-END:VEVENT
-BEGIN:VEVENT
-UID:95083406e11cca4661b9c84a938ea819da68c4f1@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270128T020000Z
-DTEND:20270128T033000Z
-SUMMARY:ProPublica\, Stanford and UC Berkeley on the Influence of Fossil Fu
- el Funding in Academia
-LOCATION:The Commonwealth Club of California\, Taube Family Auditorium\, Sa
- n Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-01-27/propublica-stanford-
- and-uc-berkeley-influence-fossil-fuel-funding-academia
-DESCRIPTION:The fossil fuel industry uses its immense profits to further it
- s own interests—essentially\, to slow the transition away from coal\, oi
- l\, and gas—in many sectors\, including the nation’s elite universitie
- s and top-tier climate science research programs.\n\nInfo & tickets: https
- ://www.commonwealthclub.org/events/2027-01-27/propublica-stanford-and-uc-b
- erkeley-influence-fossil-fuel-funding-academia
-END:VEVENT
-BEGIN:VEVENT
-UID:4215d1f89d668fe0ab1367a48bcaf9f351109a3f@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270129T030000Z
-DTEND:20270129T043000Z
-SUMMARY:SV Reads 2027: “Mind\, Body\, and Beyond!”
-LOCATION:Visual and Performing Arts Center at De Anza College\, 21250 Steve
- ns Creek Blvd\, Cupertino\, CA\, 95014
-URL:https://www.commonwealthclub.org/events/2027-01-28/sv-reads-2027-mind-b
- ody-and-beyond
-DESCRIPTION:Start the new year with fresh perspectives on health\, wellness
-  and longevity at the Silicon Valley Reads 2027 Kickoff: Mind\, Body\, and
-  Beyond! Join us for a captivating conversation with featured authors Anna
-  Johnston (The Borrowed Life of Frederick Fife)\, Silvia Vasquez-Lavado (I
- n the Shadow of the Mountain)\, and Manoush Zomorodi (Body Electric).\n\nI
- nfo & tickets: https://www.commonwealthclub.org/events/2027-01-28/sv-reads
- -2027-mind-body-and-beyond
-END:VEVENT
-BEGIN:VEVENT
-UID:a3e23a98243a3aa140cc9ff8d2a33efe563f1835@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270202T013000Z
-DTEND:20270202T030000Z
-SUMMARY:Kai Bird and Susan Goldmark: Roy Cohn's Dark Journey from Joe McCar
- thy to Donald Trump
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-02-01/kai-bird-and-susan-g
- oldmark-roy-cohns-dark-journey-joe-mccarthy-donald-trump
-DESCRIPTION:Early in his first term\, President Donald Trump reportedly ask
- ed in the heat of a political battle\, “Where’s my Roy Cohn?” He was
-  referring to his late mentor\, lawyer\, and fixer\, best known as chief a
- ide to Senator Joe McCarthy.\n\nInfo & tickets: https://www.commonwealthcl
- ub.org/events/2027-02-01/kai-bird-and-susan-goldmark-roy-cohns-dark-journe
- y-joe-mccarthy-donald-trump
-END:VEVENT
-BEGIN:VEVENT
-UID:f2fa358f3b58d5d050b824224022de50d8b22ff4@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270203T020000Z
-DTEND:20270203T033000Z
-SUMMARY:Josh Zoffer: U.S. vs. China
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-ch
- ina
-DESCRIPTION:Come get a front-seat account of the innovation war being waged
-  between the United States and China. Former White House official Josh Zof
- fer says Washington has gotten tech competition completely wrong\, and he
- ’s got a plan for America to leapfrog its rivals.\n\nInfo & tickets: htt
- ps://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china
-END:VEVENT
-BEGIN:VEVENT
-UID:36c730f4f4d67b0671b98f9c60cdf9be830b2062@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270205T023000Z
-DTEND:20270205T040000Z
-SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
-LOCATION:Orinda Public Library\, 26 Orinda Way\, Orinda\, CA\, 94563
-URL:https://www.commonwealthclub.org/events/2027-02-04/imperfect-circles-di
- scussion-group-orinda-library
-DESCRIPTION:Are you a person who never tires of talking or thinking about p
- hilosophical\, scientific or religious theories? Are you interested in psy
- chological insights\, or attempts at such insights\, into human life? Ther
- e are many who would insist that being realistic about human life means yo
- u should ignore such fundamental questions—starting around the time the 
- ink dries on your diploma. But it is unrealistic to ignore the fundamental
-  explanatory concepts that underlie each successful human civilization—c
- oncepts that sometimes help and sometimes hinder us in our pursuit of happ
- iness.\n\nInfo & tickets: https://www.commonwealthclub.org/events/2027-02-
- 04/imperfect-circles-discussion-group-orinda-library
-END:VEVENT
-BEGIN:VEVENT
-UID:877f81ffcb7f3af9b79c62ad5bdd2bb1e465cbd1@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270211T013000Z
-DTEND:20270211T030000Z
-SUMMARY:Beyond 'The Pitt': Dr. Barbara Bond on America’s Emergency Room C
- risis
-LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock Au
- ditorium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-02-10/beyond-pitt-dr-barba
- ra-bond-americas-emergency-room-crisis
-DESCRIPTION:America's emergency departments are where the nation's public h
- ealth failures converge—and where the consequences are life or death. In
-  The Wrong One Died\, emergency physician Barbara Bond takes readers insid
- e the ER to reveal a system stretched to the breaking point. Through vivid
- \, unflinching stories from the front lines\, Dr. Bond captures the daily 
- realities of emergency medicine: overcrowded waiting rooms\, staff shortag
- es\, medication scarcities\, and the constant risk of catastrophic error.\
- n\nInfo & tickets: https://www.commonwealthclub.org/events/2027-02-10/beyo
- nd-pitt-dr-barbara-bond-americas-emergency-room-crisis
-END:VEVENT
-BEGIN:VEVENT
-UID:00445a9c8f0224d95573bddd7d7e3daaf19e4ee8@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270211T190000Z
-DTEND:20270211T203000Z
-SUMMARY:The Economy 2027: Will the “Boomcession” Continue?
-LOCATION:The Commonwealth Club of California\, 110 The Embarcadero\, San Fr
- ancisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-02-11/economy-2027-will-bo
- omcession-continue
-DESCRIPTION:The Walter E. Hoadley Annual Economic Forecast\, presented by B
- ank of America. The current state of the U.S. economy has been described a
- s a “boomcession”: Even as a surge in AI investment is boosting the st
- ock market and GDP\, many ordinary Americans are feeling left behind. To b
- e sure\, the economy is still booming\, at least on paper\, and consumers 
- are still spending\, But inflation\, rising gas prices\, and borrowing cos
- ts are all putting the squeeze on households.\n\nInfo & tickets: https://w
- ww.commonwealthclub.org/events/2027-02-11/economy-2027-will-boomcession-co
- ntinue
-END:VEVENT
-BEGIN:VEVENT
-UID:bd6e07a0453976201508fb2f76c7829c82162627@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270218T020000Z
-DTEND:20270218T033000Z
-SUMMARY:Michael Auerbach: Prediction Markets and the Future of Democracy
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-02-17/michael-auerbach-pre
- diction-markets-and-future-democracy
-DESCRIPTION:In recent years\, prediction markets have swept the world\, fun
- damentally changing the nature of gambling and making their youthful pione
- ers billionaires. Quickly outpacing traditional political polling in accur
- acy\, these markets have made headlines for portending shocking events—f
- rom Donald Trump’s 2024 victory over Kamala Harris to the capture of Nic
- olas Maduro. But are these markets really a new phenomenon? And what does 
- it mean when those tasked with safeguarding democracy hold financial stake
- s in its volatility?\n\nInfo & tickets: https://www.commonwealthclub.org/e
- vents/2027-02-17/michael-auerbach-prediction-markets-and-future-democracy
-END:VEVENT
-BEGIN:VEVENT
-UID:f2f9367127765da5fbd0389599e5608f367565f1@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270224T023000Z
-DTEND:20270224T040000Z
-SUMMARY:5th Anniversary of the Russian Invasion of Ukraine: Quo Vadis? Cui 
- Bono?
-LOCATION:Lafayette Public Library\, Don Tatzin Auditorium\, Lafayette\, CA\
- , 94549
-URL:https://www.commonwealthclub.org/events/2027-02-23/5th-anniversary-russ
- ian-invasion-ukraine-quo-vadis-cui-bono
-DESCRIPTION:On the 24th of February 2022\, Russia invaded Ukraine\, startin
- g the largest and deadliest war in Europe since World War II\, in a major 
- escalation of the existing war between the two countries that began when R
- ussia attacked Ukraine in 2014. The fighting has caused hundreds of thousa
- nds of military casualties—reports claim more than 2.2 million Russian t
- roops killed and wounded\, and tens of thousands of Ukrainian civilian cas
- ualties. Russian troops occupy roughly 20 percent of Ukraine.\n\nInfo & ti
- ckets: https://www.commonwealthclub.org/events/2027-02-23/5th-anniversary-
- russian-invasion-ukraine-quo-vadis-cui-bono
-END:VEVENT
-BEGIN:VEVENT
-UID:1a668ac09f47c6ba45784c1c548c11ea423b6aa3@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270224T023000Z
-DTEND:20270224T040000Z
-SUMMARY:Amory Lovins on Disruptive Energy Futures
-LOCATION:The Commonwealth Club of California\, Taube Family Auditorium\, Sa
- n Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-02-23/amory-lovins-disrupt
- ive-energy-futures
-DESCRIPTION:In a visionary essay in Foreign Affairs\, physicist Amory Lovin
- s opened by asking\, “Where are America's formal or de facto energy poli
- cies leading us? Where might we choose to go instead?” That was 50 years
-  ago. And those critical questions remain just as relevant today\, especia
- lly against the backdrop of geopolitical tensions\, energy security concer
- ns\, and accelerating climate disruption.\n\nInfo & tickets: https://www.c
- ommonwealthclub.org/events/2027-02-23/amory-lovins-disruptive-energy-futur
- es
-END:VEVENT
-BEGIN:VEVENT
-UID:15de5836b6f20cc70e9122f8de2e956505d58cd5@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270226T030000Z
-DTEND:20270226T043000Z
-SUMMARY:Timnit Gebru: The Rise of AI and the Radicalization of a Tech Ideal
- ist
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-02-25/timnit-gebru-rise-ai
- -and-radicalization-tech-idealist
-DESCRIPTION:How can Silicon Valley produce better\, human-centered\, equita
- ble technology?\n\nInfo & tickets: https://www.commonwealthclub.org/events
- /2027-02-25/timnit-gebru-rise-ai-and-radicalization-tech-idealist
-END:VEVENT
-BEGIN:VEVENT
-UID:9d1f47fbd689651aa00236d7d0eefe3656387dd2@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270226T210000Z
-DTEND:20270226T223000Z
-SUMMARY:Justice Stephen Breyer: A Twentieth Century Life
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-02-26/justice-stephen-brey
- er-twentieth-century-life
-DESCRIPTION:Future U.S. Supreme Court Associate Justice Stephen Breyer was 
- born in San Francisco shortly before the Second World War. He grew up in a
-  cosmopolitan world: recent immigrants living alongside more established f
- amilies\; Democrats and Republicans intersecting in civic organization\; p
- eople from a mix of backgrounds and religions—Italian\, Chinese\, Africa
- n American\, Jewish\, WASP—living in purposeful community.\n\nInfo & tic
- kets: https://www.commonwealthclub.org/events/2027-02-26/justice-stephen-b
- reyer-twentieth-century-life
-END:VEVENT
-BEGIN:VEVENT
-UID:493e7a7daaf9bc33a16e89a27ce48038e4fd057e@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270302T020000Z
-DTEND:20270302T033000Z
-SUMMARY:George Hammond: Reading Others' Personalities
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-01/george-hammond-readi
- ng-others-personalities
-DESCRIPTION:Reading others’ personalities is something we all do every da
- y. But how accurately? Some managers seem to be born with the ability to r
- ead\, and then successfully manipulate\, their sales staff. And some artis
- ts intuitively create images or songs that resonate deeply with how millio
- ns feel—even though they were hardly aware of those feelings themselves.
-  But is reading others’ personalities accurately like that a skill that 
- can be learned?\n\nInfo & tickets: https://www.commonwealthclub.org/events
- /2027-03-01/george-hammond-reading-others-personalities
-END:VEVENT
-BEGIN:VEVENT
-UID:d76821f198a005cc05f574ddefff4c396b49dfc0@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270303T020000Z
-DTEND:20270303T033000Z
-SUMMARY:Robert Sutton\, Alison Fragale and Kim Scott: 20 Years of the Defin
- itive Guide to Working with and Surviving Bullies\, Jerks and More
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-02/robert-sutton-alison
- -fragale-and-kim-scott-20-years-definitive-guide-working-and
-DESCRIPTION:Twenty years ago\, Stanford professor Dr. Robert Sutton publish
- ed a popular business book about workplace bullying. Provocatively titled 
- The No A--hole Rule: Building a Civilized Workplace and Surviving One That
-  Isn’t\, the book became a bestseller and spawned a sequel.\n\nInfo & ti
- ckets: https://www.commonwealthclub.org/events/2027-03-02/robert-sutton-al
- ison-fragale-and-kim-scott-20-years-definitive-guide-working-and
-END:VEVENT
-BEGIN:VEVENT
-UID:9d0b73f16caa37cf7f652a47af2874bdaaa0bc51@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270305T020000Z
-DTEND:20270305T033000Z
-SUMMARY:Chip Bergh: A Levi’s Story
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-04/chip-bergh-levis-sto
- ry
-DESCRIPTION:How are great brands built—and rebuilt? How do grand leaders 
- ignite growth? The former president and CEO of Levi Strauss & Co. joins us
-  for an exploration of how he accomplished those goals at the head of the 
- iconic clothing company.\n\nInfo & tickets: https://www.commonwealthclub.o
- rg/events/2027-03-04/chip-bergh-levis-story
-END:VEVENT
-BEGIN:VEVENT
-UID:0d36820ebe475fbb7cd3d614039beeeaf643a61f@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270305T023000Z
-DTEND:20270305T040000Z
-SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
-LOCATION:Orinda Public Library\, 26 Orinda Way\, Orinda\, CA\, 94563
-URL:https://www.commonwealthclub.org/events/2027-03-04/imperfect-circles-di
- scussion-group-orinda-library
-DESCRIPTION:Are you a person who never tires of talking or thinking about p
- hilosophical\, scientific or religious theories? Are you interested in psy
- chological insights\, or attempts at such insights\, into human life? Ther
- e are many who would insist that being realistic about human life means yo
- u should ignore such fundamental questions—starting around the time the 
- ink dries on your diploma. But it is unrealistic to ignore the fundamental
-  explanatory concepts that underlie each successful human civilization—c
- oncepts that sometimes help and sometimes hinder us in our pursuit of happ
- iness.\n\nInfo & tickets: https://www.commonwealthclub.org/events/2027-03-
- 04/imperfect-circles-discussion-group-orinda-library
-END:VEVENT
-BEGIN:VEVENT
-UID:18a185c8516b829a3593ceb10ea4082961be1471@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270309T013000Z
-DTEND:20270309T030000Z
-SUMMARY:Learning Through Place: How Schools Can Catalyze Community and Envi
- ronmental Change
-LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock Au
- ditorium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-08/learning-through-pla
- ce-how-schools-can-catalyze-community-and-environmental
-DESCRIPTION:What if schools were not just places where students learn about
-  the world\, but places where they actively help shape the communities aro
- und them? Join us for this Transforming Our Region forum exploring how pla
- ce-based education can connect students to their local environments\, comm
- unities\, and real-world challenges while contributing to broader systems 
- change.\n\nInfo & tickets: https://www.commonwealthclub.org/events/2027-03
- -08/learning-through-place-how-schools-can-catalyze-community-and-environm
- ental
-END:VEVENT
-BEGIN:VEVENT
-UID:10c312bad4dcf43c4d85f3f4e10d582696ced081@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270312T013000Z
-DTEND:20270312T030000Z
-SUMMARY:Deborah Pearlstein: How Legal Polarization Threatens American Democ
- racy
-LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock Au
- ditorium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-11/deborah-pearlstein-h
- ow-legal-polarization-threatens-american-democracy
-DESCRIPTION:The norms that have separated law from politics in America are 
- eroding\, making democratic constitutional government increasingly hard to
-  sustain\, argues Princeton law professor Deborah Pearlstein. Her new book
- \, Losing the Law\, tells the story of how we came to this precarious mome
- nt. It describes how a decades-long revolution in both professional cultur
- e and legal thought is fueling the nation’s slide into strongman rule.\n
- \nInfo & tickets: https://www.commonwealthclub.org/events/2027-03-11/debor
- ah-pearlstein-how-legal-polarization-threatens-american-democracy
-END:VEVENT
-BEGIN:VEVENT
-UID:f883deb6b01f3320df2f96b4c4f5e511f0737872@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270312T020000Z
-DTEND:20270312T033000Z
-SUMMARY:Lindsey Caplan and Anthony Veneziale: The Art and Science of What M
- oves Us and How to Move Others
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-11/lindsey-caplan-and-a
- nthony-veneziale-art-and-science-what-moves-us-and-how-move
-DESCRIPTION:What does it take to move a room full of people? And what can t
- he co-creator of Broadway's Freestyle Love Supreme teach us about how it h
- appens? Join screenwriter-turned-organizational psychologist and author Li
- ndsey Caplan and Anthony Veneziale\, co-creator of the Tony Award-winning 
- Freestyle Love Supreme alongside Lin-Manuel Miranda and Thomas Kail\, for 
- an evening that's part performance\, part conversation\, and anything but 
- a traditional book talk.\n\nInfo & tickets: https://www.commonwealthclub.o
- rg/events/2027-03-11/lindsey-caplan-and-anthony-veneziale-art-and-science-
- what-moves-us-and-how-move
-END:VEVENT
-BEGIN:VEVENT
-UID:d70f57fedb699b33317fceb99a65bf70a742e0f7@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270319T003000Z
-DTEND:20270319T020000Z
-SUMMARY:Vladimir Alexandrov: Imperial Russian Support for the Union During 
- the Civil War
-LOCATION:The Commonwealth Club of California\, Toni Rembe Rock Auditorium\,
-  San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-18/vladimir-alexandrov-
- imperial-russian-support-union-during-civil-war
-DESCRIPTION:In 1863\, as the Civil War raged\, Russian warships suddenly ap
- peared in New York and San Francisco\, sparking celebrations across the No
- rth and raising hopes that Russia might support the United States should B
- ritain and France recognize the Confederacy.\n\nInfo & tickets: https://ww
- w.commonwealthclub.org/events/2027-03-18/vladimir-alexandrov-imperial-russ
- ian-support-union-during-civil-war
-END:VEVENT
-BEGIN:VEVENT
-UID:0bd8b9a3c8bb23190f8de7cb6884937778148392@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270319T010000Z
-DTEND:20270319T023000Z
-SUMMARY:Psychologist Daniel Goleman: From “Emotional Intelligence” to 
- “Spiritual Intelligence”
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-18/psychologist-daniel-
- goleman-emotional-intelligence-spiritual-intelligence
-DESCRIPTION:From the New York Times bestselling author of Emotional Intelli
- gence comes Spiritual Intelligence: Paths to Awakening\, a profound reckon
- ing with what he has learned over five decades as an explorer of conscious
- ness We’re all familiar with the concept of mindfulness\, and most of us
-  know that it is a harvest from Eastern thought\, translated into an Ameri
- can psychological idiom. Mindfulness practice has benefited countless peop
- le.\n\nInfo & tickets: https://www.commonwealthclub.org/events/2027-03-18/
- psychologist-daniel-goleman-emotional-intelligence-spiritual-intelligence
-END:VEVENT
-BEGIN:VEVENT
-UID:fa31757866035e9cb086726a9ef396e4f064102d@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270323T010000Z
-DTEND:20270323T023000Z
-SUMMARY:European Travel Guru Rick Steves: Italy for Food Lovers
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-22/european-travel-guru
- -rick-steves-italy-food-lovers
-DESCRIPTION:Join Rick Steves for an evening of la dolce vita! His new book\
- , Rick Steves Italy for Food Lovers\, shows you how to experience the best
-  of Italy through the timeless pleasures of its cuisine.\n\nInfo & tickets
- : https://www.commonwealthclub.org/events/2027-03-22/european-travel-guru-
- rick-steves-italy-food-lovers
-END:VEVENT
-BEGIN:VEVENT
-UID:ad0c8a9013a6511ca75e16dcd79ec6c5aaf9db84@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270324T010000Z
-DTEND:20270324T023000Z
-SUMMARY:Zephyr Teachout: Anti-Monopoly\, A Citizen’s Guide
-LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock Au
- ditorium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-23/zephyr-teachout-anti
- -monopoly-citizens-guide
-DESCRIPTION:In the midterm election\, Americans told pollsters their top pr
- iorities included affordability and corruption. The result was a nationwid
- e wave of flipped seats and legislative takeovers.\n\nInfo & tickets: http
- s://www.commonwealthclub.org/events/2027-03-23/zephyr-teachout-anti-monopo
- ly-citizens-guide
-END:VEVENT
-BEGIN:VEVENT
-UID:dfc7a9a3f3884667b1c50c1bd420c1c65e43b573@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270326T003000Z
-DTEND:20270326T020000Z
-SUMMARY:Robert Mark Kamen: A Screenwriter’s Journey
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-25/robert-mark-kamen-sc
- reenwriters-journey
-DESCRIPTION:The man who wrote The Karate Kid\, The Fifth Element\, and the 
- Taken franchises was also an international drug trafficker. True\, and he 
- says that’s not even the craziest part of his life\, which he recounts i
- n his new memoir A Very Particular Set of Skills. Come see him at Commonwe
- alth Club World Affairs to hear all about it.\n\nInfo & tickets: https://w
- ww.commonwealthclub.org/events/2027-03-25/robert-mark-kamen-screenwriters-
- journey
-END:VEVENT
-BEGIN:VEVENT
-UID:7378550111bb39d5714d436aca6930d51438e65e@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270326T010000Z
-DTEND:20270326T023000Z
-SUMMARY:Spelman College President Ayanna Howard: A New Human Vision for AI
-LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock Au
- ditorium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-25/spelman-college-pres
- ident-ayanna-howard-new-human-vision-ai
-DESCRIPTION:Dr. Ayanna Howard\, a Black woman who works in robotics\, is ac
- customed to the ways systems and networks tend to serve the few at the exp
- ense of the many. She argues that artificial intelligence\, including robo
- tics\, is not built with a moral center. That means that if we want it to 
- serve all humanity\, we must provide the compass.\n\nInfo & tickets: https
- ://www.commonwealthclub.org/events/2027-03-25/spelman-college-president-ay
- anna-howard-new-human-vision-ai
-END:VEVENT
-BEGIN:VEVENT
-UID:8b72dec49b9c04b896c28626d0a1cc93f23feec1@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270327T000000Z
-DTEND:20270327T013000Z
-SUMMARY:Humanities West Presents Beethoven the Revolutionary
-LOCATION:The Commonwealth Club of California\, Taube Family Auditorium\, Sa
- n Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-03-26/humanities-west-pres
- ents-beethoven-revolutionary
-DESCRIPTION:Ludwig van Beethoven died on March 26\, 1827\, after a lifetime
-  of composing music that still thrills audiences around the world. Humanit
- ies West celebrates those invaluable cultural contributions on the 200th A
- nniversary of his death by featuring two Bay Area music scholars and popul
- ar lecturers—and a special focus on the Ode to Joy of Beethoven's Ninth 
- Symphony. The Road to the Ninth: Beethoven’s Symphonic Journey\n\nInfo &
-  tickets: https://www.commonwealthclub.org/events/2027-03-26/humanities-we
- st-presents-beethoven-revolutionary
-END:VEVENT
-BEGIN:VEVENT
-UID:813b76b04ac07ce0375278c45e23fdf984611268@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270402T013000Z
-DTEND:20270402T030000Z
-SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
-LOCATION:Orinda Public Library\, 26 Orinda Way\, Orinda\, CA\, 94563
-URL:https://www.commonwealthclub.org/events/2027-04-01/imperfect-circles-di
- scussion-group-orinda-library
-DESCRIPTION:Are you a person who never tires of talking or thinking about p
- hilosophical\, scientific or religious theories? Are you interested in psy
- chological insights\, or attempts at such insights\, into human life? Ther
- e are many who would insist that being realistic about human life means yo
- u should ignore such fundamental questions—starting around the time the 
- ink dries on your diploma. But it is unrealistic to ignore the fundamental
-  explanatory concepts that underlie each successful human civilization—c
- oncepts that sometimes help and sometimes hinder us in our pursuit of happ
- iness.\n\nInfo & tickets: https://www.commonwealthclub.org/events/2027-04-
- 01/imperfect-circles-discussion-group-orinda-library
-END:VEVENT
-BEGIN:VEVENT
-UID:873af44eac03fbb05ac9abc6f714b66292846013@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270424T000000Z
-DTEND:20270424T013000Z
-SUMMARY:Humanities West presents Mark Twain in His Own Words
-LOCATION:The Commonwealth Club of California\, Taube Family Auditorium\, Sa
- n Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-04-23/humanities-west-pres
- ents-mark-twain-his-own-words
-DESCRIPTION:Sit down with Humanities West to enjoy one of the first stand-u
- p comedians: Mark Twain. In his own words. Mark Twain’s worldwide on-sta
- ge performances in the 19th century were successfully imitated by many gre
- at actors throughout the second half of the 20th century\, including Mark 
- Dawidziak\, who has been impersonating Twain for over 45 years. And no lon
- ger needs any makeup to pull that off.\n\nInfo & tickets: https://www.comm
- onwealthclub.org/events/2027-04-23/humanities-west-presents-mark-twain-his
- -own-words
-END:VEVENT
-BEGIN:VEVENT
-UID:336b0fcbb120cc7f47db3c425b5f33669193f83c@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270507T013000Z
-DTEND:20270507T030000Z
-SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
-LOCATION:Orinda Public Library\, 26 Orinda Way\, Orinda\, CA\, 94563
-URL:https://www.commonwealthclub.org/events/2027-05-06/imperfect-circles-di
- scussion-group-orinda-library
-DESCRIPTION:Are you a person who never tires of talking or thinking about p
- hilosophical\, scientific or religious theories? Are you interested in psy
- chological insights\, or attempts at such insights\, into human life? Ther
- e are many who would insist that being realistic about human life means yo
- u should ignore such fundamental questions—starting around the time the 
- ink dries on your diploma. But it is unrealistic to ignore the fundamental
-  explanatory concepts that underlie each successful human civilization—c
- oncepts that sometimes help and sometimes hinder us in our pursuit of happ
- iness.\n\nInfo & tickets: https://www.commonwealthclub.org/events/2027-05-
- 06/imperfect-circles-discussion-group-orinda-library
-END:VEVENT
-BEGIN:VEVENT
-UID:6fbe039e129046516e018b9e195e61b5616d60c5@ccfeed
-DTSTAMP:20261206T212121Z
-DTSTART:20270604T010000Z
-DTEND:20270604T023000Z
-SUMMARY:An Evening with Dan Ashley: Side Quests to Significance
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-06-03/evening-dan-ashley-s
- ide-quests-significance
-DESCRIPTION:What if the measure of a significant life isn't what you accumu
- lated\, but what you awakened in other people? "An Evening with Dan Ashley
- " is not simply an interview with a celebrated broadcaster and musician. I
- t is a 65-minute journey through the "side quests" that shaped Dan's life
- —and the people who became better\, braver and more purposeful because h
- e chose to pursue them. This evening asks a simple question: Who will you 
- become because of the life you've been given?\n\nInfo & tickets: https://w
- ww.commonwealthclub.org/events/2027-06-03/evening-dan-ashley-side-quests-s
- ignificance
 END:VEVENT
 END:VCALENDAR
