@@ -19,7 +19,7 @@
    "title": "Holiday Mixer at the Club 2026: Music, Art, Bites and Bevs",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-08T03:03:45.190100+00:00"
+  "fetched": "2026-12-11T06:40:12.714104+00:00"
  },
  "https://www.commonwealthclub.org/events/2026-12-14/out-darkness-rediscovering-classic-swedish-literature": {
   "detail": {
@@ -30,7 +30,7 @@
    "title": "Out of the Darkness: Rediscovering Classic Swedish Literature",
    "venue": "Commonwealth Club World Affairs of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-08T03:03:45.190100+00:00"
+  "fetched": "2026-12-11T06:40:12.714104+00:00"
  },
  "https://www.commonwealthclub.org/events/2026-12-15/quantum-threat-what-happens-when-our-digital-locks-stop-working": {
   "detail": {
@@ -41,7 +41,7 @@
    "title": "The Quantum Threat: What Happens When Our Digital Locks Stop Working",
    "venue": "Commonwealth Club World Affairs of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-08T03:03:45.190100+00:00"
+  "fetched": "2026-12-11T06:40:12.714104+00:00"
  },
  "https://www.commonwealthclub.org/events/2026-12-16/longevity-trap-why-obsessive-pursuit-longevity-making-us-sick-and-how-actually": {
   "detail": {
@@ -63,7 +63,7 @@
    "title": "Should Huckleberry Finn Be Banned from Our Schools \u2014 For Its Own Good?",
    "venue": "The Commonwealth Club of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-08T03:03:45.190100+00:00"
+  "fetched": "2026-12-11T06:40:12.714104+00:00"
  },
  "https://www.commonwealthclub.org/events/2026-12-17/jon-haveman-economics-immigration": {
   "detail": {
@@ -263,6 +263,17 @@
   },
   "fetched": "2026-12-09T00:09:15.546465+00:00"
  },
+ "https://www.commonwealthclub.org/events/2027-02-02/reading-californians-susanna-kwans-awake-floating-city": {
+  "detail": {
+   "description": "Imagine a future San Francisco where years of relentless rain have flooded the streets, neighborhoods are disappearing beneath the water, and most residents have abandoned the city. What happens to the people who choose to stay?",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-02-03T01:00:00",
+   "title": "Reading Californians: Susanna Kwan\u2019s Awake in the Floating City",
+   "venue": "Commonwealth Club World Affairs of California"
+  },
+  "fetched": "2026-12-11T06:40:12.714104+00:00"
+ },
  "https://www.commonwealthclub.org/events/2027-02-03/dr-dora-linda-wang-should-american-health-care-be-about-healing-or-profit": {
   "detail": {
    "description": "In the past two decades, a seismic shift has occurred within the walls of our nation's hospitals and doctors offices. The medical profession\u2014once considered a sacred, cherished vocation\u2014has devolved into a business motivated by a desire for profits. Even psychiatry, once the mainstay of the human interaction between doctor and patient, has fallen victim to rising costs and dictates by insurance sources.",
@@ -345,6 +356,17 @@
   },
   "fetched": "2026-12-09T00:09:15.546465+00:00"
  },
+ "https://www.commonwealthclub.org/events/2027-02-22/robin-carhart-harris-michael-pollan-how-psychedelics-work": {
+  "detail": {
+   "description": "We are living through a renaissance in attitudes toward psychedelic drugs, a moment when scientists are exploring the capabilities of these controversial drugs. From depression and anxiety to chronic pain and eating disorders, psychedelics are being used to provide relief from suffering in cases where all other treatments have fallen short. But what exactly are these substances doing? Can they teach us something about how the brain works and how mental illness takes hold?",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-02-23T02:00:00",
+   "title": "Robin Carhart-Harris with Michael Pollan: How Psychedelics Work",
+   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-11T06:40:12.714104+00:00"
+ },
  "https://www.commonwealthclub.org/events/2027-02-23/5th-anniversary-russian-invasion-ukraine-quo-vadis-cui-bono": {
   "detail": {
    "description": "On the 24th of February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties\u2014reports claim more than 2.2 million Russian troops killed and wounded, and tens of thousands of Ukrainian civilian casualties. Russian troops occupy roughly 20 percent of Ukraine.",
@@ -388,6 +410,28 @@
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-09T00:09:15.546465+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-03-01/george-hammond-reading-others-personalities": {
+  "detail": {
+   "description": "Reading others\u2019 personalities is something we all do every day. But how accurately? Some managers seem to be born with the ability to read, and then successfully manipulate, their sales staff. And some artists intuitively create images or songs that resonate deeply with how millions feel\u2014even though they were hardly aware of those feelings themselves. But is reading others\u2019 personalities accurately like that a skill that can be learned?",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-03-02T02:00:00",
+   "title": "George Hammond: Reading Others' Personalities",
+   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-11T06:40:12.714104+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-03-02/robert-sutton-alison-fragale-and-kim-scott-20-years-definitive-guide-working-and": {
+  "detail": {
+   "description": "Twenty years ago, Stanford professor Dr. Robert Sutton published a popular business book about workplace bullying. Provocatively titled The No A--hole Rule: Building a Civilized Workplace and Surviving One That Isn\u2019t, the book became a bestseller and spawned a sequel.",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-03-03T02:00:00",
+   "title": "Robert Sutton, Alison Fragale and Kim Scott: 20 Years of the Definitive Guide to Working with and Surviving Bullies, Jerks and More",
+   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-11T06:40:12.714104+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-04/chip-bergh-levis-story": {
   "detail": {
