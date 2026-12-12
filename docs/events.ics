@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d3a681f470a1a6a6d08cb564af74603df636612d@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20261118T010000Z
 DTEND:20261118T023000Z
 SUMMARY:Distinguished Citizens Awards Annual Gala 2026
@@ -25,26 +25,8 @@ DESCRIPTION:The 38th Commonwealth Club World Affairs' Distinguished Citizen
  org/events/2026-11-17/distinguished-citizens-awards-annual-gala-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:2bf74cd9c0d3288111e1c815bc875c8439854ac4@ccfeed
-DTSTAMP:20261211T064023Z
-DTSTART:20261212T013000Z
-DTEND:20261212T030000Z
-SUMMARY:Holiday Mixer at the Club 2026: Music\, Art\, Bites and Bevs
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2026-12-11/holiday-mixer-club-2
- 026-music-art-bites-and-bevs
-DESCRIPTION:You are cordially invited to an evening of holiday cheer\, good
-  company\, and great music at our annual Holiday Mixer. Co-presidents and 
- Co-CEOs Gloria Duffy and Philip Yun will announce what exciting things awa
- it us in 2027 at Commonwealth Club World Affairs. Be in the know and learn
-  about all the great programs the Club offers its members.\n\nInfo & ticke
- ts: https://www.commonwealthclub.org/events/2026-12-11/holiday-mixer-club-
- 2026-music-art-bites-and-bevs
-END:VEVENT
-BEGIN:VEVENT
 UID:d20f220c4b7856ac55ebee864c257452d08bc9d7@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20261215T020000Z
 DTEND:20261215T033000Z
 SUMMARY:Out of the Darkness: Rediscovering Classic Swedish Literature
@@ -59,8 +41,27 @@ DESCRIPTION:Join Vendela Vida\, David Katznelson\, and Ulf Olsson to celebr
  /out-darkness-rediscovering-classic-swedish-literature
 END:VEVENT
 BEGIN:VEVENT
+UID:d5ad31c706a5d32c8a266e78d11fc2565f0419be@ccfeed
+DTSTAMP:20261212T063757Z
+DTSTART:20261215T030000Z
+DTEND:20261215T043000Z
+SUMMARY:Demanding Justice for Jacky and the Asian American Community
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
+ orium\, San Francisco\, CA\, 94105
+URL:https://www.commonwealthclub.org/events/2026-12-14/demanding-justice-ja
+ cky-and-asian-american-community
+DESCRIPTION:On Thanksgiving Eve\, Jacky Liang\, a 42-year-old Cantonese che
+ f and immigrant\, was beaten on a Brooklyn subway platform while heading h
+ ome from an 11-hour shift. He died nine days later. His death drew thousan
+ ds to march across the Brooklyn Bridge\, sparked an outpouring of support 
+ for his family\, and set off a national debate over public safety\, juveni
+ le justice\, and whether Asian Americans receive the protection and justic
+ e they are owed.\n\nInfo & tickets: https://www.commonwealthclub.org/event
+ s/2026-12-14/demanding-justice-jacky-and-asian-american-community
+END:VEVENT
+BEGIN:VEVENT
 UID:3c0ca5e0194e3486fb884153b6af593a50aad971@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20261216T020000Z
 DTEND:20261216T033000Z
 SUMMARY:The Quantum Threat: What Happens When Our Digital Locks Stop Workin
@@ -79,7 +80,7 @@ DESCRIPTION:We rely on encryption every day\, usually without thinking abou
 END:VEVENT
 BEGIN:VEVENT
 UID:acf55c7fc084aee1b3407eaaa608d2f3f270720e@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20261217T013000Z
 DTEND:20261217T030000Z
 SUMMARY:The Longevity Trap: Why the Obsessive Pursuit of Longevity Is Makin
@@ -98,7 +99,7 @@ DESCRIPTION:What if the obsessive pursuit of health’s itself making us si
 END:VEVENT
 BEGIN:VEVENT
 UID:e811fa12a3f32f2fc3a2148951335cf2afbfd65b@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20261217T020000Z
 DTEND:20261217T033000Z
 SUMMARY:Should Huckleberry Finn Be Banned from Our Schools — For Its Own 
@@ -117,7 +118,7 @@ DESCRIPTION:The Adventures of Huckleberry Finn has been in trouble almost f
 END:VEVENT
 BEGIN:VEVENT
 UID:d7547b71175706e8ee173f61bfc489dc5aea7995@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20261218T023000Z
 DTEND:20261218T040000Z
 SUMMARY:Jon Haveman: The Economics of Immigration
@@ -137,7 +138,7 @@ DESCRIPTION:Masked troops of ICE and CBP are scooping up immigrants\, occas
 END:VEVENT
 BEGIN:VEVENT
 UID:05acbfc184c99c6ad3f086d9b8c74f906f936d9a@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270106T180000Z
 DTEND:20270106T193000Z
 SUMMARY:AI and the Economy\, with SF Fed’s Mary C. Daly
@@ -157,7 +158,7 @@ DESCRIPTION:Mary C. Daly is president and chief executive officer of the Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:5f29cf86f0e7591cffb0395a351641cb22ea1c34@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270108T013000Z
 DTEND:20270108T030000Z
 SUMMARY:Michael Shellenberger and Alex Gutentag: The Left’s War on Realit
@@ -177,7 +178,7 @@ DESCRIPTION:In The Left’s War on Reality\, Michael Shellenberger and Alex
 END:VEVENT
 BEGIN:VEVENT
 UID:49955a369517b7e5bd20e6525b63eb009969ca04@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270108T023000Z
 DTEND:20270108T040000Z
 SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
@@ -197,7 +198,7 @@ DESCRIPTION:Are you a person who never tires of talking or thinking about p
 END:VEVENT
 BEGIN:VEVENT
 UID:1f868a7750508c8df735e9969bac2322ebe1e126@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270112T013000Z
 DTEND:20270112T030000Z
 SUMMARY:Mike Lynch: Escape From Alcatraz—Part II
@@ -214,7 +215,7 @@ DESCRIPTION:On June 6\, 2024\, Commonwealth Club World Affairs hosted Mike
 END:VEVENT
 BEGIN:VEVENT
 UID:5199a38823e26d8c5108cd56992deb49cf4ab0ea@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270114T013000Z
 DTEND:20270114T030000Z
 SUMMARY:Reinventing Local Government in the Bay Area: From Incremental Refo
@@ -232,7 +233,7 @@ DESCRIPTION:Join us for "Reinventing Local Government in the Bay Area\," a
 END:VEVENT
 BEGIN:VEVENT
 UID:4550c17855bb83b8d57e96206d382c442dd5a7f5@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270115T013000Z
 DTEND:20270115T030000Z
 SUMMARY:Chinese Americans: The Most Litigious\, Civilly Disobedient America
@@ -253,7 +254,7 @@ DESCRIPTION:David Y. Lei\, born in Taiwan\, immigrated to the United States
 END:VEVENT
 BEGIN:VEVENT
 UID:e2cff2cf249cab8aa9af3a5ec62a47bc5aecf6a2@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270115T023000Z
 DTEND:20270115T040000Z
 SUMMARY:From Cyberselfish to the Nerd Reich: The Rise of Radical Silicon Va
@@ -272,7 +273,7 @@ DESCRIPTION:Paulina Borsook’s work Cyberselfish—now in a current printi
 END:VEVENT
 BEGIN:VEVENT
 UID:8d620e4de22d3f9c9f8f84bc675398ea3f3150d8@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270120T013000Z
 DTEND:20270120T030000Z
 SUMMARY:Robert Alter: The Language of Fiction\, the Craft of Writing and th
@@ -290,7 +291,7 @@ DESCRIPTION:What distinguishes the prose of great novels? How have celebrat
 END:VEVENT
 BEGIN:VEVENT
 UID:4b24b4518541655e0887adb4212f9269a237107e@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270120T020000Z
 DTEND:20270120T033000Z
 SUMMARY:MythBusters’ Adam Savage on Finding Joy in Making Things
@@ -311,7 +312,7 @@ DESCRIPTION:Former “MythBusters” co-host Adam Savage has been described
 END:VEVENT
 BEGIN:VEVENT
 UID:91c0f6059986ff40be9b86bc5ef39934d16441ca@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270122T020000Z
 DTEND:20270122T033000Z
 SUMMARY:‘Where You Find Me’ Film Screening and Q&A
@@ -332,7 +333,7 @@ DESCRIPTION:Where You Find Me is a short film directed by Jen Tocquigny tha
 END:VEVENT
 BEGIN:VEVENT
 UID:5607776c1185c0a987d99d5bb497e2613031e4f3@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270126T020000Z
 DTEND:20270126T033000Z
 SUMMARY:Little-Known (and Shocking) Revelations About the Character and Con
@@ -348,7 +349,7 @@ DESCRIPTION:How do scholars and experts rate the presidents? Who was smart\
 END:VEVENT
 BEGIN:VEVENT
 UID:26d588a34478b2ba93b0fe1c897462905dc51f12@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270127T013000Z
 DTEND:20270127T030000Z
 SUMMARY:Nico Perrino: Free Speech Generation
@@ -363,7 +364,7 @@ DESCRIPTION:Learn about the men and women who transformed America’s First
 END:VEVENT
 BEGIN:VEVENT
 UID:66b00b61b8157035d8451d38bf9ce015eb6c99f2@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270127T013000Z
 DTEND:20270127T030000Z
 SUMMARY:NPR’s Emily Feng on How China’s Repression Fueled a Militant Mo
@@ -384,7 +385,7 @@ DESCRIPTION:What drove a few thousand men and women from the deserts and ci
 END:VEVENT
 BEGIN:VEVENT
 UID:95083406e11cca4661b9c84a938ea819da68c4f1@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270128T020000Z
 DTEND:20270128T033000Z
 SUMMARY:ProPublica\, Stanford and UC Berkeley on the Influence of Fossil Fu
@@ -402,7 +403,7 @@ DESCRIPTION:The fossil fuel industry uses its immense profits to further it
 END:VEVENT
 BEGIN:VEVENT
 UID:4215d1f89d668fe0ab1367a48bcaf9f351109a3f@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270129T030000Z
 DTEND:20270129T043000Z
 SUMMARY:SV Reads 2027: “Mind\, Body\, and Beyond!”
@@ -420,7 +421,7 @@ DESCRIPTION:Start the new year with fresh perspectives on health\, wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:a3e23a98243a3aa140cc9ff8d2a33efe563f1835@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270202T013000Z
 DTEND:20270202T030000Z
 SUMMARY:Kai Bird and Susan Goldmark: Roy Cohn’s Dark Journey from Joe McC
@@ -438,7 +439,7 @@ DESCRIPTION:Early in his first term\, President Donald Trump reportedly ask
 END:VEVENT
 BEGIN:VEVENT
 UID:0e7c1307f89b121f7e0ed95b2e05b94e00c29d0d@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270203T010000Z
 DTEND:20270203T023000Z
 SUMMARY:Reading Californians: Susanna Kwan’s Awake in the Floating City
@@ -452,24 +453,8 @@ DESCRIPTION:Imagine a future San Francisco where years of relentless rain h
  ents/2027-02-02/reading-californians-susanna-kwans-awake-floating-city
 END:VEVENT
 BEGIN:VEVENT
-UID:f2fa358f3b58d5d050b824224022de50d8b22ff4@ccfeed
-DTSTAMP:20261211T064023Z
-DTSTART:20270203T020000Z
-DTEND:20270203T033000Z
-SUMMARY:Josh Zoffer: U.S. vs. China
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audit
- orium\, San Francisco\, CA\, 94105
-URL:https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-ch
- ina
-DESCRIPTION:Come get a front-seat account of the innovation war being waged
-  between the United States and China. Former White House official Josh Zof
- fer says Washington has gotten tech competition completely wrong\, and he
- ’s got a plan for America to leapfrog its rivals.\n\nInfo & tickets: htt
- ps://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china
-END:VEVENT
-BEGIN:VEVENT
 UID:3f090e965eb80dfd681a4ef48ae2f18fc96c987a@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270204T023000Z
 DTEND:20270204T040000Z
 SUMMARY:Dr. Dora-Linda Wang: Should American Health Care Be About Healing o
@@ -489,7 +474,7 @@ DESCRIPTION:In the past two decades\, a seismic shift has occurred within t
 END:VEVENT
 BEGIN:VEVENT
 UID:36c730f4f4d67b0671b98f9c60cdf9be830b2062@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270205T023000Z
 DTEND:20270205T040000Z
 SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
@@ -509,7 +494,7 @@ DESCRIPTION:Are you a person who never tires of talking or thinking about p
 END:VEVENT
 BEGIN:VEVENT
 UID:877f81ffcb7f3af9b79c62ad5bdd2bb1e465cbd1@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270211T013000Z
 DTEND:20270211T030000Z
 SUMMARY:Beyond ‘The Pitt’: Dr. Barbara Bond on America’s Emergency Ro
@@ -530,7 +515,7 @@ DESCRIPTION:America’s emergency departments are where the nation’s publ
 END:VEVENT
 BEGIN:VEVENT
 UID:00445a9c8f0224d95573bddd7d7e3daaf19e4ee8@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270211T190000Z
 DTEND:20270211T203000Z
 SUMMARY:The Economy 2027: Will the “Boomcession” Continue?
@@ -550,7 +535,7 @@ DESCRIPTION:The Walter E. Hoadley Annual Economic Forecast\, presented by B
 END:VEVENT
 BEGIN:VEVENT
 UID:c74694f5a04a6ddace596274002d02d362e1d274@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270217T020000Z
 DTEND:20270217T033000Z
 SUMMARY:Robin Sharma: Being Fully Human in an Artificial Age
@@ -567,7 +552,7 @@ DESCRIPTION:Robin Sharma\, the bestselling author of The 5AM Club and The M
 END:VEVENT
 BEGIN:VEVENT
 UID:bd6e07a0453976201508fb2f76c7829c82162627@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270218T020000Z
 DTEND:20270218T033000Z
 SUMMARY:Michael Auerbach: Prediction Markets and the Future of Democracy
@@ -587,7 +572,7 @@ DESCRIPTION:In recent years\, prediction markets have swept the world\, fun
 END:VEVENT
 BEGIN:VEVENT
 UID:eeb4eba88901e540d885a610ab84a2e7fd089862@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270221T193000Z
 DTEND:20270221T210000Z
 SUMMARY:Lunar New Year Lunch
@@ -604,7 +589,7 @@ DESCRIPTION:Gung Hay Fat Choy! Join Commonwealth Club World Affairs members
 END:VEVENT
 BEGIN:VEVENT
 UID:dec4f4911af35b8d3fd9ea47400795e9210d99d6@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270223T020000Z
 DTEND:20270223T033000Z
 SUMMARY:Robin Carhart-Harris with Michael Pollan: How Psychedelics Work
@@ -624,7 +609,7 @@ DESCRIPTION:We are living through a renaissance in attitudes toward psyched
 END:VEVENT
 BEGIN:VEVENT
 UID:f2f9367127765da5fbd0389599e5608f367565f1@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270224T023000Z
 DTEND:20270224T040000Z
 SUMMARY:5th Anniversary of the Russian Invasion of Ukraine: Quo Vadis? Cui 
@@ -645,7 +630,7 @@ DESCRIPTION:On the 24th of February 2022\, Russia invaded Ukraine\, startin
 END:VEVENT
 BEGIN:VEVENT
 UID:1a668ac09f47c6ba45784c1c548c11ea423b6aa3@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270224T023000Z
 DTEND:20270224T040000Z
 SUMMARY:Amory Lovins on Disruptive Energy Futures
@@ -664,7 +649,7 @@ DESCRIPTION:In a visionary essay in Foreign Affairs\, physicist Amory Lovin
 END:VEVENT
 BEGIN:VEVENT
 UID:15de5836b6f20cc70e9122f8de2e956505d58cd5@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270226T030000Z
 DTEND:20270226T043000Z
 SUMMARY:Timnit Gebru: The Rise of AI and the Radicalization of a Tech Ideal
@@ -679,7 +664,7 @@ DESCRIPTION:How can Silicon Valley produce better\, human-centered\, equita
 END:VEVENT
 BEGIN:VEVENT
 UID:9d1f47fbd689651aa00236d7d0eefe3656387dd2@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270226T210000Z
 DTEND:20270226T223000Z
 SUMMARY:Justice Stephen Breyer: A Twentieth Century Life
@@ -698,7 +683,7 @@ DESCRIPTION:Future U.S. Supreme Court Associate Justice Stephen Breyer was
 END:VEVENT
 BEGIN:VEVENT
 UID:493e7a7daaf9bc33a16e89a27ce48038e4fd057e@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270302T020000Z
 DTEND:20270302T033000Z
 SUMMARY:George Hammond: Reading Others' Personalities
@@ -717,7 +702,7 @@ DESCRIPTION:Reading others’ personalities is something we all do every da
 END:VEVENT
 BEGIN:VEVENT
 UID:d76821f198a005cc05f574ddefff4c396b49dfc0@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270303T020000Z
 DTEND:20270303T033000Z
 SUMMARY:Robert Sutton\, Alison Fragale and Kim Scott: 20 Years of the Defin
@@ -735,7 +720,7 @@ DESCRIPTION:Twenty years ago\, Stanford professor Dr. Robert Sutton publish
 END:VEVENT
 BEGIN:VEVENT
 UID:9d0b73f16caa37cf7f652a47af2874bdaaa0bc51@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270305T020000Z
 DTEND:20270305T033000Z
 SUMMARY:Chip Bergh: A Levi’s Story
@@ -751,7 +736,7 @@ DESCRIPTION:How are great brands built—and rebuilt? How do grand leaders
 END:VEVENT
 BEGIN:VEVENT
 UID:0d36820ebe475fbb7cd3d614039beeeaf643a61f@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270305T023000Z
 DTEND:20270305T040000Z
 SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
@@ -771,7 +756,7 @@ DESCRIPTION:Are you a person who never tires of talking or thinking about p
 END:VEVENT
 BEGIN:VEVENT
 UID:18a185c8516b829a3593ceb10ea4082961be1471@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270309T013000Z
 DTEND:20270309T030000Z
 SUMMARY:Learning Through Place: How Schools Can Catalyze Community and Envi
@@ -791,7 +776,7 @@ DESCRIPTION:What if schools were not just places where students learn about
 END:VEVENT
 BEGIN:VEVENT
 UID:081da578cc231e6315de3bf51d04afeca9fe3ded@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270309T013000Z
 DTEND:20270309T030000Z
 SUMMARY:Reforming the U.S. Health-Care System in 2027: The Role of AI and D
@@ -811,8 +796,24 @@ DESCRIPTION:Over the past two decades\, the U.S. health-care system has und
  ion
 END:VEVENT
 BEGIN:VEVENT
+UID:47ea4dbe27f2a2ba31e91ec2cae1030c83a9ff65@ccfeed
+DTSTAMP:20261212T063757Z
+DTSTART:20270310T023000Z
+DTEND:20270310T040000Z
+SUMMARY:Defending Taiwan: How to Avoid a War with China
+LOCATION:Lafayette Public Library\, Don Tatzin Auditorium\, Lafayette\, CA\
+ , 94549
+URL:https://www.commonwealthclub.org/events/2027-03-09/defending-taiwan-how
+ -avoid-war-china
+DESCRIPTION:Most Americans sense that a war with China would be a catastrop
+ he\, and most assume it will not happen. Eyck Freymann argues that whether
+  it happens depends on choices being made right now—in Washington\, Beij
+ ing\, Taipei and Tokyo.\n\nInfo & tickets: https://www.commonwealthclub.or
+ g/events/2027-03-09/defending-taiwan-how-avoid-war-china
+END:VEVENT
+BEGIN:VEVENT
 UID:10c312bad4dcf43c4d85f3f4e10d582696ced081@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270312T013000Z
 DTEND:20270312T030000Z
 SUMMARY:Deborah Pearlstein: How Legal Polarization Threatens American Democ
@@ -832,7 +833,7 @@ DESCRIPTION:The norms that have separated law from politics in America are
 END:VEVENT
 BEGIN:VEVENT
 UID:f883deb6b01f3320df2f96b4c4f5e511f0737872@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270312T020000Z
 DTEND:20270312T033000Z
 SUMMARY:Lindsey Caplan and Anthony Veneziale: The Art and Science of What M
@@ -853,7 +854,7 @@ DESCRIPTION:What does it take to move a room full of people? And what can t
 END:VEVENT
 BEGIN:VEVENT
 UID:d70f57fedb699b33317fceb99a65bf70a742e0f7@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270319T003000Z
 DTEND:20270319T020000Z
 SUMMARY:Vladimir Alexandrov: Imperial Russian Support for the Union During 
@@ -871,7 +872,7 @@ DESCRIPTION:In 1863\, as the Civil War raged\, Russian warships suddenly ap
 END:VEVENT
 BEGIN:VEVENT
 UID:0bd8b9a3c8bb23190f8de7cb6884937778148392@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270319T010000Z
 DTEND:20270319T023000Z
 SUMMARY:Psychologist Daniel Goleman: From “Emotional Intelligence” to 
@@ -890,8 +891,27 @@ DESCRIPTION:From the New York Times bestselling author of Emotional Intelli
  psychologist-daniel-goleman-emotional-intelligence-spiritual-intelligence
 END:VEVENT
 BEGIN:VEVENT
+UID:111b0f372da687b4d6954b57bf0ceaf537d9b835@ccfeed
+DTSTAMP:20261212T063757Z
+DTSTART:20270323T003000Z
+DTEND:20270323T020000Z
+SUMMARY:A New Era in Astronomy: Three Telescopes that Will Revolutionize Ou
+ r Understanding in the Years to Come
+LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock Au
+ ditorium\, San Francisco\, CA\, 94105
+URL:https://www.commonwealthclub.org/events/2027-03-22/new-era-astronomy-th
+ ree-telescopes-will-revolutionize-our-understanding-years
+DESCRIPTION:We are currently witnessing the debut of three major telescopes
+ —the James Webb and Nancy Roman in space\, and the Vera Rubin on the gro
+ und in Chile. They complement each other\, and each is going to produce a 
+ flow of data the likes of which we have never seen before—especially fro
+ m the last two.\n\nInfo & tickets: https://www.commonwealthclub.org/events
+ /2027-03-22/new-era-astronomy-three-telescopes-will-revolutionize-our-unde
+ rstanding-years
+END:VEVENT
+BEGIN:VEVENT
 UID:fa31757866035e9cb086726a9ef396e4f064102d@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270323T010000Z
 DTEND:20270323T023000Z
 SUMMARY:European Travel Guru Rick Steves: Italy for Food Lovers
@@ -907,7 +927,7 @@ DESCRIPTION:Join Rick Steves for an evening of la dolce vita! His new book\
 END:VEVENT
 BEGIN:VEVENT
 UID:ad0c8a9013a6511ca75e16dcd79ec6c5aaf9db84@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270324T010000Z
 DTEND:20270324T023000Z
 SUMMARY:Zephyr Teachout: Anti-Monopoly\, A Citizen’s Guide
@@ -923,7 +943,7 @@ DESCRIPTION:In the midterm election\, Americans told pollsters their top pr
 END:VEVENT
 BEGIN:VEVENT
 UID:dfc7a9a3f3884667b1c50c1bd420c1c65e43b573@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270326T003000Z
 DTEND:20270326T020000Z
 SUMMARY:Robert Mark Kamen: A Screenwriter’s Journey
@@ -941,7 +961,7 @@ DESCRIPTION:The man who wrote The Karate Kid\, The Fifth Element\, and the
 END:VEVENT
 BEGIN:VEVENT
 UID:7378550111bb39d5714d436aca6930d51438e65e@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270326T010000Z
 DTEND:20270326T023000Z
 SUMMARY:Spelman College President Ayanna Howard: A New Human Vision for AI
@@ -959,7 +979,7 @@ DESCRIPTION:Dr. Ayanna Howard\, a Black woman who works in robotics\, is ac
 END:VEVENT
 BEGIN:VEVENT
 UID:8b72dec49b9c04b896c28626d0a1cc93f23feec1@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270327T000000Z
 DTEND:20270327T013000Z
 SUMMARY:Humanities West Presents Beethoven the Revolutionary
@@ -978,7 +998,7 @@ DESCRIPTION:Ludwig van Beethoven died on March 26\, 1827\, after a lifetime
 END:VEVENT
 BEGIN:VEVENT
 UID:813b76b04ac07ce0375278c45e23fdf984611268@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270402T013000Z
 DTEND:20270402T030000Z
 SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
@@ -998,7 +1018,7 @@ DESCRIPTION:Are you a person who never tires of talking or thinking about p
 END:VEVENT
 BEGIN:VEVENT
 UID:171ee70bc2597d02b45d820cf84e77d308ae4f06@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270415T003000Z
 DTEND:20270415T020000Z
 SUMMARY:The Unruly Universe: The Struggle to Decipher Our Expanding Cosmos
@@ -1017,7 +1037,7 @@ DESCRIPTION:For more than a century\, ever since Edwin Hubble discovered th
 END:VEVENT
 BEGIN:VEVENT
 UID:873af44eac03fbb05ac9abc6f714b66292846013@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270424T000000Z
 DTEND:20270424T013000Z
 SUMMARY:Humanities West presents Mark Twain in His Own Words
@@ -1036,7 +1056,7 @@ DESCRIPTION:Sit down with Humanities West to enjoy one of the first stand-u
 END:VEVENT
 BEGIN:VEVENT
 UID:acdcbc63f6645ac812336420419775932f11f994@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270504T003000Z
 DTEND:20270504T020000Z
 SUMMARY:Matt Ridley: The Rational Pessimist
@@ -1055,7 +1075,7 @@ DESCRIPTION:It is a terrible time to be alive. It’s also the least bad ti
 END:VEVENT
 BEGIN:VEVENT
 UID:336b0fcbb120cc7f47db3c425b5f33669193f83c@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270507T013000Z
 DTEND:20270507T030000Z
 SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
@@ -1075,7 +1095,7 @@ DESCRIPTION:Are you a person who never tires of talking or thinking about p
 END:VEVENT
 BEGIN:VEVENT
 UID:6fbe039e129046516e018b9e195e61b5616d60c5@ccfeed
-DTSTAMP:20261211T064023Z
+DTSTAMP:20261212T063757Z
 DTSTART:20270604T010000Z
 DTEND:20270604T023000Z
 SUMMARY:An Evening with Dan Ashley: Side Quests to Significance
