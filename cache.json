@@ -111,14 +111,14 @@
  },
  "https://www.commonwealthclub.org/events/2027-01-11/mike-lynch-escape-alcatraz-part-ii": {
   "detail": {
-   "description": "On June 6, 2024, Commonwealth Club World Affairs hosted Mike Lynch and Ken Widner to discuss Ken\u2019s uncles' famous, and assumed to be famously failed, 1962 escape from Alcatraz. Since then, the Discovery Channel has given their story more attention and new research, and a different conclusion has been reached.",
+   "description": "On June 6, 2024, Commonwealth Club World Affairs hosted Mike Lynch and Ken Widner to discuss Ken\u2019s uncles\u2019 famous, and assumed to be famously failed, 1962 escape from Alcatraz. Since then, the Discovery Channel has given their story more attention and new research, and a different conclusion has been reached.",
    "end_iso": null,
    "livestream": false,
    "start_iso": "2027-01-12T01:30:00",
    "title": "Mike Lynch: Escape From Alcatraz\u2014Part II",
    "venue": "The Commonwealth Club of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-10T04:17:20.013456+00:00"
+  "fetched": "2026-12-13T05:16:34.531634+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-01-13/reinventing-local-government-bay-area-incremental-reform-systemic-change": {
   "detail": {
@@ -251,6 +251,17 @@
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-12T06:37:00.315670+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china": {
+  "detail": {
+   "description": "Come get a front-seat account of the innovation war being waged between the United States and China. Former White House official Josh Zoffer says Washington has gotten tech competition completely wrong, and he\u2019s got a plan for America to leapfrog its rivals.",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-02-03T02:00:00",
+   "title": "Josh Zoffer: U.S. vs. China",
+   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-13T05:16:34.531634+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-02-02/reading-californians-susanna-kwans-awake-floating-city": {
   "detail": {
@@ -629,7 +640,7 @@
    "title": "Matt Ridley: The Rational Pessimist",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-10T04:17:20.013456+00:00"
+  "fetched": "2026-12-13T05:16:34.531634+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-05-06/imperfect-circles-discussion-group-orinda-library": {
   "detail": {
