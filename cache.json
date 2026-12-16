@@ -10,17 +10,6 @@
   },
   "fetched": "2026-12-15T10:52:53.947204+00:00"
  },
- "https://www.commonwealthclub.org/events/2026-12-15/quantum-threat-what-happens-when-our-digital-locks-stop-working": {
-  "detail": {
-   "description": "We rely on encryption every day, usually without thinking about it. It protects our bank accounts, medical records, government systems, business communications, intellectual property, and much of the infrastructure that makes modern life work. But what happens if the mathematics behind some of those protections can be broken?",
-   "end_iso": null,
-   "livestream": false,
-   "start_iso": "2026-12-16T02:00:00",
-   "title": "The Quantum Threat: What Happens When Our Digital Locks Stop Working",
-   "venue": "Commonwealth Club World Affairs of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
-  },
-  "fetched": "2026-12-15T10:52:53.947204+00:00"
- },
  "https://www.commonwealthclub.org/events/2026-12-16/longevity-trap-why-obsessive-pursuit-longevity-making-us-sick-and-how-actually": {
   "detail": {
    "description": "What if the obsessive pursuit of health\u2019s itself making us sick? The global wellness economy is booming: biometric wearables, longevity podcasts, and biohacking influencers peddling supplements, cold plunges, and five-figure drug regimens. The pursuit of health and longevity has never been more complicated or more expensive.",
@@ -96,7 +85,7 @@
    "title": "Mike Lynch: Escape From Alcatraz\u2014Part II",
    "venue": "The Commonwealth Club of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-13T05:16:34.531634+00:00"
+  "fetched": "2026-12-16T06:39:07.982045+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-01-13/reinventing-local-government-bay-area-incremental-reform-systemic-change": {
   "detail": {
@@ -239,7 +228,7 @@
    "title": "Josh Zoffer: U.S. vs. China",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-13T05:16:34.531634+00:00"
+  "fetched": "2026-12-16T06:39:07.982045+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-02-02/reading-californians-susanna-kwans-awake-floating-city": {
   "detail": {
@@ -400,6 +389,17 @@
   },
   "fetched": "2026-12-15T10:52:53.947204+00:00"
  },
+ "https://www.commonwealthclub.org/events/2027-03-02/cruel-way-wage-war-how-water-fuels-violence": {
+  "detail": {
+   "description": "Water, and the access to it, has long been used as a weapon of war. From the first recorded major water war that erupted around 2500 BC, in ancient Sumeria to the modern wars with Israel targeting Gaza\u2019s water infrastructure and Russia's relentless attacks on the Ukrainian water systems, water conflicts has played a pivotal role in human history and development. Almost 350 water conflicts were documented worldwide in 2023, a 50 percent rise on 2022, a record year, according to the Pacific Institute, a California-based nonpartisan think tank tracking water violence.",
+   "end_iso": null,
+   "livestream": false,
+   "start_iso": "2027-03-03T01:30:00",
+   "title": "A Cruel Way to Wage War: How Water Fuels Violence",
+   "venue": "Commonwealth Club World Affairs of California, 110 The Embarcadero, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-16T06:39:07.982045+00:00"
+ },
  "https://www.commonwealthclub.org/events/2027-03-02/robert-sutton-alison-fragale-and-kim-scott-20-years-definitive-guide-working-and": {
   "detail": {
    "description": "Twenty years ago, Stanford professor Dr. Robert Sutton published a popular business book about workplace bullying. Provocatively titled The No A--hole Rule: Building a Civilized Workplace and Surviving One That Isn\u2019t, the book became a bestseller and spawned a sequel.",
@@ -487,6 +487,28 @@
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-15T10:52:53.947204+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-03-15/ms-nows-stephanie-ruhle-work-life-money-and-power-minding-your-business": {
+  "detail": {
+   "description": "Journalist and former Wall Street banker Stephanie Ruhle isn\u2019t afraid to say what others are thinking. Just ask hall-of-fame Hoosier basketball coach Bobby Knight, who described her as a \u201ctiger zipped into a kitten suit.\u201d But she\u2019s not always so fierce. She\u2019s the first to tear up when a small business owner claws out of credit card debt thanks to one her financial literacy segments, and the first to laugh at her own flops, because 1) they\u2019re funny and 2) they help someone else.",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-03-16T01:00:00",
+   "title": "MS NOW\u2019s Stephanie Ruhle: Work, Life, Money and the Power of Minding Your Business",
+   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-16T06:39:07.982045+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-03-17/katie-mack-how-build-universe": {
+  "detail": {
+   "description": "What is the universe made of, and how do we know? For decades, physicists have studied this question, circling the most fundamental yet enigmatic building blocks of our world. Descending to levels below the more familiar atoms, and into the subatomic particles and fields that make up the quantum realm, this astonishing level of physical reality has become the key to understanding the workings of the universe. But it has held its secrets close, and its rules have defied models since scientists first attempted to map its terrain.",
+   "end_iso": null,
+   "livestream": false,
+   "start_iso": "2027-03-18T00:30:00",
+   "title": "Katie Mack: How to Build a Universe",
+   "venue": "The Commonwealth Club of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-16T06:39:07.982045+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-18/psychologist-daniel-goleman-emotional-intelligence-spiritual-intelligence": {
   "detail": {
@@ -618,7 +640,7 @@
    "title": "Matt Ridley: The Rational Pessimist",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-13T05:16:34.531634+00:00"
+  "fetched": "2026-12-16T06:39:07.982045+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-05-06/imperfect-circles-discussion-group-orinda-library": {
   "detail": {
