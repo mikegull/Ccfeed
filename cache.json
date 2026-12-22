@@ -74,7 +74,7 @@
    "title": "Mike Lynch: Escape From Alcatraz\u2014Part II",
    "venue": "The Commonwealth Club of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-19T17:41:53.315287+00:00"
+  "fetched": "2026-12-22T19:56:50.061516+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-01-13/reinventing-local-government-bay-area-incremental-reform-systemic-change": {
   "detail": {
@@ -217,7 +217,7 @@
    "title": "Josh Zoffer: U.S. vs. China",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-19T17:41:53.315287+00:00"
+  "fetched": "2026-12-22T19:56:50.061516+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-02-02/reading-californians-susanna-kwans-awake-floating-city": {
   "detail": {
@@ -398,7 +398,7 @@
    "title": "A Cruel Way to Wage War: How Water Fuels Violence",
    "venue": "Commonwealth Club World Affairs of California, 110 The Embarcadero, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-19T17:41:53.315287+00:00"
+  "fetched": "2026-12-22T19:56:50.061516+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-02/robert-sutton-alison-fragale-and-kim-scott-20-years-definitive-guide-working-and": {
   "detail": {
@@ -497,7 +497,7 @@
    "title": "MS NOW\u2019s Stephanie Ruhle: Work, Life, Money and the Power of Minding Your Business",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-19T17:41:53.315287+00:00"
+  "fetched": "2026-12-22T19:56:50.061516+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-17/katie-mack-how-build-universe": {
   "detail": {
@@ -508,7 +508,7 @@
    "title": "Katie Mack: How to Build a Universe",
    "venue": "The Commonwealth Club of California, Toni Rembe Rock Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-19T17:41:53.315287+00:00"
+  "fetched": "2026-12-22T19:56:50.061516+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-03-18/psychologist-daniel-goleman-emotional-intelligence-spiritual-intelligence": {
   "detail": {
@@ -640,7 +640,7 @@
    "title": "Pulitzer Prize-Winning Reporter Peter Jamison on the Rise of JD Vance",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-19T17:41:53.315287+00:00"
+  "fetched": "2026-12-22T19:56:50.061516+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-05-03/matt-ridley-rational-pessimist": {
   "detail": {
@@ -651,7 +651,7 @@
    "title": "Matt Ridley: The Rational Pessimist",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-19T17:41:53.315287+00:00"
+  "fetched": "2026-12-22T19:56:50.061516+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-05-06/imperfect-circles-discussion-group-orinda-library": {
   "detail": {
@@ -674,5 +674,16 @@
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-21T21:43:02.910784+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-06-03/imperfect-circles-discussion-group-orinda-library": {
+  "detail": {
+   "description": "Are you a person who never tires of talking or thinking about philosophical, scientific or religious theories? Are you interested in psychological insights, or attempts at such insights, into human life? There are many who would insist that being realistic about human life means you should ignore such fundamental questions\u2014starting around the time the ink dries on your diploma. But it is unrealistic to ignore the fundamental explanatory concepts that underlie each successful human civilization\u2014concepts that sometimes help and sometimes hinder us in our pursuit of happiness.",
+   "end_iso": null,
+   "livestream": false,
+   "start_iso": "2027-06-04T01:30:00",
+   "title": "Imperfect Circles Discussion Group at the Orinda Library",
+   "venue": "Orinda Public Library, 26 Orinda Way, Orinda, CA, 94563"
+  },
+  "fetched": "2026-12-22T19:56:50.061516+00:00"
  }
 }
