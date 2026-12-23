@@ -10,17 +10,6 @@
   },
   "fetched": "2026-12-21T21:43:02.910784+00:00"
  },
- "https://www.commonwealthclub.org/events/2027-01-06/ai-and-economy-sf-feds-mary-c-daly": {
-  "detail": {
-   "description": "Mary C. Daly is president and chief executive officer of the Federal Reserve Bank of San Francisco. In that capacity, she serves the Twelfth Federal Reserve District in setting monetary policy. Prior to that, President Daly was the executive vice president and director of research at the San Francisco Fed, which she joined in 1996. Join us for a discussion on the economic implications of artificial intelligence and how it might impact productivity, employment and growth.",
-   "end_iso": null,
-   "livestream": true,
-   "start_iso": "2027-01-06T18:00:00",
-   "title": "AI and the Economy, with SF Fed\u2019s Mary C. Daly",
-   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
-  },
-  "fetched": "2026-12-21T21:43:02.910784+00:00"
- },
  "https://www.commonwealthclub.org/events/2027-01-06/one-million-documentary-screening-and-discussion": {
   "detail": {
    "description": "Filmed over 10 years, the Oscar-nominated documentary One in a Million depicts one girl\u2019s epic journey from Syria to Germany and back again. She and her family navigate war, exile and heartbreak in a foreign land, illuminating the complexities of the refugee experience.",
@@ -31,6 +20,17 @@
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
   "fetched": "2026-12-21T21:43:02.910784+00:00"
+ },
+ "https://www.commonwealthclub.org/events/2027-01-06/opportunities-and-challenges-sf-feds-mary-daly-monetary-policy-2027": {
+  "detail": {
+   "description": "San Francisco Federal Reserve Bank President Mary C. Daly will deliver keynote remarks and participate in a moderated conversation at Commonwealth Club World Affairs of California in San Francisco to share her perspectives on the U.S. economy, the outlook for growth and inflation, and how monetary policy is positioned heading into 2027.",
+   "end_iso": null,
+   "livestream": true,
+   "start_iso": "2027-01-06T18:00:00",
+   "title": "Opportunities and Challenges: SF Fed\u2019s Mary Daly on Monetary Policy in 2027",
+   "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
+  },
+  "fetched": "2026-12-23T19:38:18.654089+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-01-07/imperfect-circles-discussion-group-orinda-library": {
   "detail": {
@@ -63,7 +63,7 @@
    "title": "Beyond the Molecule: The Convergence of Biopharma, Health Care & Technology",
    "venue": "Commonwealth Club World Affairs of California, Taube Family Auditorium, San Francisco, CA, 94105"
   },
-  "fetched": "2026-12-20T17:50:30.041171+00:00"
+  "fetched": "2026-12-23T19:38:18.654089+00:00"
  },
  "https://www.commonwealthclub.org/events/2027-01-11/mike-lynch-escape-alcatraz-part-ii": {
   "detail": {
